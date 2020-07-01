@@ -1,4 +1,4 @@
-**CRYPTO HOW TO:**
+**CRYPTO HOW TO (commands in bold):**
 1. Run in terminal: **sudo cpan -i Crypt::Twofish**
 and follow the instructions.
 

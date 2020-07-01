@@ -12,6 +12,11 @@ https://www.youtube.com/watch?v=p1bpI7pabxU
 
 **Internet/Advertise BLOCKER** - User can block/unblock websites at OSI level 7 (DNS) or OSI level 3 (iptables). Useful to restrict access to some sites especially for child protection. List of advertise sites available, and user has the option to block all of them or to upload customized lists.
 
+![](https://www.2transfer.eu/github/pics/schema1.JPG)
+
+
+![](https://www.2transfer.eu/github/pics/schema2.JPG)
+
 **Encrypton/Decryption** - User can encrypt file or messages and send it to partner in a encrypted form.
 https://www.youtube.com/watch?v=osEerk72XCQ
 

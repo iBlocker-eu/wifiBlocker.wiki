@@ -4,3 +4,10 @@
 2. wget https://www.2transfer.eu/iblocker/Pi4_installer-github_1July2020.sh -P /tmp/IB
 3. sudo chmod 755 /tmp/IB/Pi4_installer-github_1July2020.sh
 4. sudo /tmp/IB/Pi4_installer-github_1July2020.sh
+5. After PI reboot the Wifi Network named **iBlocker** would be available, and password to attach is **test1234** (which could be changed).
+
+In browser user could load http://172.25.1.1 
+User could authenticate with **user/pass=iblocker/test1234**
+
+
+

@@ -7,7 +7,9 @@
 5. After PI reboot the Wifi Network named **iBlocker** would be available, and password to attach is **test1234** (which could be changed).
 
 In browser user could load http://172.25.1.1 
+
 User could authenticate with **user/pass=iblocker/test1234**
 
+![](https://www.2transfer.eu/github/pics/firstpage.JPG)
 
 

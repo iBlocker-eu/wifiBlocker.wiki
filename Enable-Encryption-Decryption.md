@@ -26,7 +26,7 @@ Example how to delete all files older than 5 minutes:
 
 ------------------------------//--------------------------
 
-Then user could upload file to be encrypted with a 16 bytes key, download the encrypted file and send it to his partner:
+Then user could upload the file that needs to be encrypted with a 16 bytes key, download the encrypted file and send it to his partner:
 
 ![](https://www.2transfer.eu/github/pics/dlcrypt.JPG)
 

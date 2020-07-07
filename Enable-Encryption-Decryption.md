@@ -25,6 +25,7 @@ Example how to delete all files older than 5 minutes:
 **sudo find /tmp -name "*" -type f -mmin +5 -exec rm -f {} \; >/dev/null 2>&1**
 
 ------------------------------//--------------------------
+
 Then user could upload file to be encrypted with a 16 bytes key:
 
 ![](https://www.2transfer.eu/github/pics/crypt.JPG)

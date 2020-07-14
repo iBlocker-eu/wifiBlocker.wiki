@@ -1,4 +1,4 @@
-**iBlocker Installation Steps (as user pi, and ssh enabled):**
+**iBlocker Installation Steps (as user pi, and ssh enabled - just create an empty  text file named ssh, on boot):**
 
 1. **mkdir /tmp/IB** on a new installed Raspberry Pi4 (2020-05-27-raspios-buster-lite-armhf.img)
 

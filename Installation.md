@@ -1,14 +1,16 @@
-**iBlocker Installation Steps (as user pi, and ssh enabled - just create an empty  text file named ssh, on boot):**
+**iBlocker Installation Steps
 
-1. **mkdir /tmp/IB** on a new installed Raspberry Pi4 (2020-05-27-raspios-buster-lite-armhf.img)
+1. Write latest Raspbian on a microSD card, minimum 4GB, and enable ssh - just create an empty  text file named ssh on boot, then login to Pi (username/pass=pi/raspberry) 
 
-2.  **wget https://www.2transfer.eu/iblocker/Pi4_installer-github_1July2020.sh -P /tmp/IB**
+3. **mkdir /tmp/IB** on a new installed Raspberry Pi4 (2020-05-27-raspios-buster-lite-armhf.img)
 
-3. **sudo chmod 755 /tmp/IB/Pi4_installer-github_1July2020.sh**
+4.  **wget https://www.2transfer.eu/iblocker/Pi4_installer-github_1July2020.sh -P /tmp/IB**
 
-4. **sudo /tmp/IB/Pi4_installer-github_1July2020.sh**
+5. **sudo chmod 755 /tmp/IB/Pi4_installer-github_1July2020.sh**
 
-5. After PI reboot the Wifi Network named **iBlocker** would be available, and password to attach is **test1234** (which could be changed).
+6. **sudo /tmp/IB/Pi4_installer-github_1July2020.sh**
+
+7. After PI reboot the Wifi Network named **iBlocker** would be available, and password to attach is **test1234** (which could be changed).
 
 In browser user could load http://172.25.1.1 
 

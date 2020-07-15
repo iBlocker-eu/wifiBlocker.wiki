@@ -2,9 +2,9 @@
 1. Run in terminal: **sudo cpan -i Crypt::Twofish**
 and follow the instructions.
 
-2. As pi user, launch below below commands in terminal (command to delete .txt files from CRYPTO folder, older than 5 minutes):
+2. As pi user, launch below below commands in terminal (command to delete .txt files from CRYPTO folder, every 12 hours, older than 5 minutes):
 
-**(crontab -l;echo '*/2 * * * * sudo find /var/www/html/CRYPTO/ -name "*.txt" -type f -mmin +5 -exec rm -f {} \; >/dev/null 2>&1')|crontab -**
+**(crontab -l;echo '0 */12 * * * sudo find /var/www/html/CRYPTO/ -name "*.txt" -type f -mmin +5 -exec rm -f {} \; >/dev/null 2>&1')|crontab -**
 
 
 Command below to empty INSERTED folder every 720 minutes (12 hours)  (files older than 5 min):

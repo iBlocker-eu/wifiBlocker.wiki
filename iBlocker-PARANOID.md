@@ -1,4 +1,4 @@
-**Install iBlocker PARANOID**
+**Install iBlocker_PARANOID**
 1. Download the https://www.2transfer.eu/iblocker/PI4_Paranoid_iBlocker.zip
 2. Unzip it and write the .img file to a microSD card (min 4GB, Class 10), using  **Win32DiskImager** on Linux or **Etcher** for Linux.
 3. Insert card in PI4, power on and in a minute the iBlocker_PARANOID Wifi (SSID) would be available; use network passphrase=**test1234** to attach to it.
@@ -7,5 +7,5 @@
 
 PS: Incoming Access to iBlocker from all countries IP ranges is blocked; outgoing traffic is allowed. User should unblock needed countries
 
-![](https://www.2transfer.eu/github/pics/unlock_country.JPG)
+![](https://www.2transfer.eu/github/pics/unblock_country.JPG)
 

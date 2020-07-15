@@ -2,7 +2,7 @@
 
 **iBlocker** = Internet Blocker, device based on **Raspberry Pi3/P4** and offering the following functions:
 
-**FIREWALL** - User can block IP ranges allocated to countries.
+**FIREWALL** - User can block IP ranges allocated to countries -> https://github.com/iBlocker-eu/iBlocker/wiki/iBlocker-PARANOID
 
 **Access POINT** - The device can be used as an Access Point for all devices located in house (every IOT Wifi controlled device as lightbulbs, laptops, printers, sensors etc). It can be connected to an Internet router (via ETH), or to a Smartphone (Android or IOS) which has been configured as a Mobile Hotspot (-> no landline needed for Internet access-> mobility, and no long term contracts involved). Also can offer another layer of security on top of 
 Internet provider security. 

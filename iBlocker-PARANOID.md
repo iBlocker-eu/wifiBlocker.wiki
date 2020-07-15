@@ -5,7 +5,7 @@
 4. Load http://172.25.1.1 in your browser (username/pass=**iblocker/test1234**)
 5. Enjoy!
 
-PS: **Incoming Access** to iBlocker from **all** countries** IP ranges **is **blocked**; outgoing traffic is allowed. User should unblock needed countries
+PS: **Incoming Access to iBlocker from all countries IP ranges is blocked**; outgoing traffic is allowed. User should unblock needed countries
 
 ![](https://www.2transfer.eu/github/pics/unblock_country.JPG)
 

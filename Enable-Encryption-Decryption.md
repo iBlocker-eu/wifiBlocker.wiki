@@ -31,3 +31,6 @@ Then user could upload the file that needs to be encrypted with a 16 bytes key, 
 ![](https://www.2transfer.eu/github/pics/dlcrypt.JPG)
 
 A .txt extension would be added to the file. The receiver should delete it.
+
+
+**HOW TO:** [HOW TO](https://www.youtube.com/watch?v=osEerk72XCQ)

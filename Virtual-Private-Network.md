@@ -9,3 +9,6 @@ Then add your IPSEC_PSK **Pre Shared Key**, **Username**, **Password** and **Ext
 
 
 HELP available at http://iblocker.freemyip.com/piwall/HELP/vpn_help.html
+
+
+* User should unblock incoming access from his country - Config Menu -> Unblock selected country

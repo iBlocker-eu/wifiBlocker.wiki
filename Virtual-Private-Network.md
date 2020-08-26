@@ -12,3 +12,6 @@ HELP available at http://iblocker.freemyip.com/piwall/HELP/vpn_help.html
 
 
 * User should unblock incoming access from his country - Config Menu -> Unblock selected country
+
+
+[HOW TO](https://www.youtube.com/watch?v=p1bpI7pabxU )

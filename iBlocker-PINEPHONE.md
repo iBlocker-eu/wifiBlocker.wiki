@@ -3,7 +3,7 @@
 [OPERATING SYSTEM](https://gitlab.com/ubports/community-ports/pinephone#how-do-i-install-ubuntu-touch-on-my-pinephone)
 
 ## Enable SSH
-Supposed Pinephone IP is 172.25.1.128, open a terminal and as launch **sudo  mount -o remount,rw /**
+Supposed Pinephone IP is 172.25.1.128, open a terminal and launch: **sudo  mount -o remount,rw /**
 
   and generate ssh keys as below:
 **sudo ssh-keygen -t rsa -q -f "/root/.ssh/id_rsa" -N ""**

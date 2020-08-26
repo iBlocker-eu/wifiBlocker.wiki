@@ -2,4 +2,26 @@
 
 [OPERATING SYSTEM](https://gitlab.com/ubports/community-ports/pinephone#how-do-i-install-ubuntu-touch-on-my-pinephone)
 
-# Enable SSH
+## Enable SSH
+Supposed Pinephone IP is 172.25.1.128, open a terminal and as launch **sudo  mount -o remount,rw /**
+
+  and generate ssh keys as below:
+**sudo ssh-keygen -t rsa -q -f "/root/.ssh/id_rsa" -N ""**
+
+**sudo cp /root/.ssh/id_rsa.pub /root/.ssh/authorized_keys**
+
+**sudo ssh -o StrictHostKeyChecking=no root@localhost "exit"**
+
+**sudo cp /root/.ssh /home/phablet -R**
+
+**sudo service ssh start**
+
+
+Copy id_rsa to Raspberry PI (172.25.1.1) or another Linux machine:
+
+**scp /root/.ssh/id_rsa pi@172.25.1.1:/tmp**
+
+On PI or Linux:
+
+**ssh -i  /tmp/id_rsa root@172.25.1.128 **   
+

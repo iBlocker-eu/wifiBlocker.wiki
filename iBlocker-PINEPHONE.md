@@ -21,7 +21,7 @@ Copy id_rsa to Raspberry PI (172.25.1.1) or another Linux machine:
 
 **scp /root/.ssh/id_rsa pi@172.25.1.1:/tmp**
 
-On PI or Linux:
+From PI or Linux, user can ssh to iBlocker PINEPHONE:
 
-**ssh -i  /tmp/id_rsa root@172.25.1.128 **   
+**ssh -i  /tmp/id_rsa root@172.25.1.128**
 

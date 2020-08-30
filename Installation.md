@@ -1,10 +1,17 @@
 **iBlocker Installation Steps**
 
-1. Download the image from https://www.2transfer.eu/iblocker/PI4_Paranoid_iBlocker.zip unzip it and flash it to microSD card (**min 4GB, Class 10**), using **Win32DiskImager** on Windows or **Etcher** for Linux.
+1. Download Raspberry Pi OS (32-bit) Lite (Minimal image based on Debian Buster) it and flash it to microSD card (**min 4GB, Class 10**), using **Win32DiskImager** on Windows or **Etcher** for Linux.
+Or Write img on a new SD card via dd command (format card before): **sudo dd if=Paranoid.img of=/dev/sdb bs=4M** in case microSD card is detected as /dev/sdb, or /dev/mmcblk0
 
-Write img on a new SD card via dd command (format card before): **sudo dd if=Paranoid.img of=/dev/sdb bs=4M** in case microSD card is detected as /dev/sdb, or /dev/mmcblk0
+2. As user pi, ssh to Pi4 then create folder:   **mkdir /tmp/IB**
 
-2. Insert card in PI4, power on and in a minute the **iBlocker_PARANOID Wifi (SSID)** would be available; use network passphrase=**test1234** to attach to it.
+3. **sudo wget https://www.2transfer.eu/iblocker/installer.sh -P /tmp/IB**
+
+4. **sudo chmod 755 /tmp/IB/installer.sh**
+
+5. **sudo /tmp/IB/installer.sh**
+
+After installation is done (PI reboot) **iBlocker_PARANOID Wifi (SSID)** would be available; use network passphrase=**test1234** to attach to it.
 3. Load http://172.25.1.1 in your browser (username/pass=**iblocker/test1234**)
 
 Enjoy!

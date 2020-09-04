@@ -2,6 +2,8 @@ User can block access from countries IP ranges (can select country or upload a t
 
 ![](https://www.2transfer.eu/github/pics/block_countries.JPG)
 
+List of countries IDs available at [https://github.com/iBlocker-eu/iBlocker/blob/master/bulk-block-countries.txt](https://github.com/iBlocker-eu/iBlocker/blob/master/bulk-block-countries.txt)
+
 An ipset list is created as below:
 # ipset list
 

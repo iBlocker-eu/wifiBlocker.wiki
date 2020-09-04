@@ -6,7 +6,7 @@
 
 Write img on a new SD card via dd command (format card before): **sudo dd if=iBlocker_OPEN.img of=/dev/sdb bs=4M** in case microSD card is detected as **/dev/sdb**, or /dev/mmcblk0
 
-3. Insert card in PI4, power on and in a minute the iBlocker* Wifi (SSID) would be available; use network passphrase=test1234 to attach to it.
+3. Insert card in PI4, power on and in a minute the iBlocker* Wifi (SSID) would be available; use network passphrase=**test1234** to attach to it.
 Load **http://172.25.1.1** in your browser (**username/pass=iblocker/test1234**)
 Enjoy!
 

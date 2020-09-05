@@ -12,7 +12,7 @@ Or in Linux, write img on a new SD card via dd command (format card before): **s
 
 5. **sudo /tmp/IB/installer.sh**
 
-After installation is done (Pi3/Pi4 reboot), **iBlocker* Wifi (SSID)** would be available; use network passphrase=**test1234** to attach to it, then load http://172.25.1.1 in your browser (username/pass=**iblocker/test1234**)
+After installation is done (Pi3/Pi4 reboot), **iBlocker_ Wifi (SSID)** would be available; use network passphrase=**test1234** to attach to it, then load http://172.25.1.1 in your browser (username/pass=**iblocker/test1234**)
 
 Enjoy!
 

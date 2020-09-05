@@ -10,6 +10,7 @@ and follow the instructions.
 Command below to empty INSERTED folder every 720 minutes (12 hours)  (files older than 5 min):
 
 **(crontab -l;echo '0 */12 * * * sudo find /usr/lib/cgi-bin/piwall/INSERTED/ -name "*" -type f -mmin +5 -exec rm -f {} \; >/dev/null 2>&1')|crontab -**
+                                   --------------------------------------//--------------------------------------
 
 Check: **crontab -l**
 

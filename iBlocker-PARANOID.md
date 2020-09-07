@@ -11,7 +11,7 @@ in case microSD card is detected as /dev/sdb,  or /dev/mmcblk0
 4. Load http://172.25.1.1 in your browser (username/pass=**iblocker/test1234**)
 5. Enjoy!
 
-PS: **Incoming traffic to iBlocker from all countries IP ranges is blocked**; outgoing traffic is allowed. User should unblock needed countries
+PS: **Incoming traffic to iBlocker from all countries IP ranges is blocked**; outgoing traffic is allowed, so the user has no impact on browsing any website. User should unblock needed countries in case would like to allow access from those countries to his iBlocker.
 
 ![](https://www.2transfer.eu/github/pics/unblock_country.JPG)
 

@@ -1,7 +1,7 @@
 **Install iBlocker_PARANOID**
 1. Download the https://www.2transfer.eu/iblocker/Paranoid.zip
 
-2. Unzip it and write the .img file to a microSD card (min 4GB, Class 10), using  **Win32DiskImager** on Windows or **Etcher** for Linux.
+2. Unzip it and write the .img file on a microSD card (min 4GB, Class 10), using  **Win32DiskImager** on Windows or **Etcher** for Linux.
 
 Write img on a new SD card via **dd** command (format card before):
 **sudo dd if=Paranoid.img of=/dev/sdb bs=4M**

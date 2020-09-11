@@ -10,5 +10,5 @@ Write img on a new SD card via dd command (format card before): **sudo dd if=iBl
 Load **http://172.25.1.1** in your browser (**username/pass=iblocker/test1234**)
 Enjoy!
 
-PS: Incoming traffic to iBlocker from all countries IP ranges **is it NOT blocked**; user has to block them, list of countries available at [https://github.com/iBlocker-eu/iBlocker/blob/master/bulk-block-countries.txt](https://github.com/iBlocker-eu/iBlocker/blob/master/bulk-block-countries.txt)
+PS: Incoming traffic to iBlocker from all countries IP ranges **is it NOT blocked**; user has to block it, list of countries available at [https://github.com/iBlocker-eu/iBlocker/blob/master/bulk-block-countries.txt](https://github.com/iBlocker-eu/iBlocker/blob/master/bulk-block-countries.txt)
 

@@ -1,8 +1,9 @@
 iBlocker Installation Steps (tested on Intel NUC)
 
 1. **sudo apt-get install firmware-iwlwifi**  - to install the Wifi driver
-2. Create user pi with admin rights and add below line in /etc/sudoers
-pi ALL=(ALL) NOPASSWD:ALL
+2. Create user pi with admin rights and add below line in /etc/sudoers:
+
+**pi ALL=(ALL) NOPASSWD:ALL**
 
 3. As user pi, ssh to Debian then create folder: **mkdir /tmp/IB**
 

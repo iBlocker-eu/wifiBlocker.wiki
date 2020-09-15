@@ -7,7 +7,7 @@ iBlocker Installation Steps (tested on Intel NUC)
 
 3. As user pi, ssh to Debian then create folder: **mkdir /tmp/IB**
 
-**sudo wget https://www.2transfer.eu/iblocker/installer-DEBIAN.sh -P /tmp/IB**
+**sudo wget https://www.2transfer.eu/iblocker/installer_DEBIAN.sh -P /tmp/IB**
 
 **sudo chmod 755 /tmp/IB/installer.sh**
 

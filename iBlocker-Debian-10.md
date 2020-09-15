@@ -16,9 +16,9 @@ and a **reboot**.
 
 **sudo wget https://www.2transfer.eu/iblocker/installer_DEBIAN.sh -P /tmp/IB**
 
-**sudo chmod 755 /tmp/IB/installer.sh**
+**sudo chmod 755 /tmp/IB/installer_DEBIAN.sh**
 
-**sudo /tmp/IB/installer.sh**
+**sudo /tmp/IB/installer_DEBIAN.sh**
 
 After installation is done (PC reboot), iBlocker_OPEN Wifi (SSID) would be available; use network passphrase=test1234 to attach to it, then load http://172.25.1.1 in your browser (username/pass=iblocker/test1234)
 

@@ -20,7 +20,7 @@ and a **reboot**.
 
 **sudo /tmp/IB/installer_DEBIAN.sh**
 
-After installation is done (PC reboot), iBlocker_OPEN Wifi (SSID) would be available; use network passphrase=test1234 to attach to it, then load http://172.25.1.1 in your browser (username/pass=iblocker/test1234)
+After installation is done (PC reboot), iBlocker_OPEN Wifi (SSID) would be available; use network passphrase=**test1234** to attach to it, then load **http://172.25.1.1** in your browser (username/pass=**iblocker/test1234**)
 
 
 *

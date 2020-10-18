@@ -4,6 +4,8 @@
 
 [MOBIAN](https://wiki.pine64.org/index.php/PinePhone_Software_Releases#Mobian)
 
+[OpenSUSE](https://wiki.pine64.org/index.php/PinePhone_Software_Releases#openSUSE)
+
 ## Enable SSH
 Supposed Pinephone IP is 172.25.1.128, open a terminal and launch: **sudo  mount -o remount,rw /**
 

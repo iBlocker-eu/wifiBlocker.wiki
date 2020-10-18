@@ -1,6 +1,6 @@
 [Smartphone HARDWARE](https://www.pine64.org/pinephone/)
 
-[OPERATING SYSTEM](https://gitlab.com/ubports/community-ports/pinephone#how-do-i-install-ubuntu-touch-on-my-pinephone)
+[Ubuntu Touch](https://gitlab.com/ubports/community-ports/pinephone#how-do-i-install-ubuntu-touch-on-my-pinephone)
 
 ## Enable SSH
 Supposed Pinephone IP is 172.25.1.128, open a terminal and launch: **sudo  mount -o remount,rw /**

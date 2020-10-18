@@ -2,6 +2,8 @@
 
 [Ubuntu Touch](https://gitlab.com/ubports/community-ports/pinephone#how-do-i-install-ubuntu-touch-on-my-pinephone)
 
+[MOBIAN](https://wiki.pine64.org/index.php/PinePhone_Software_Releases#Mobian)
+
 ## Enable SSH
 Supposed Pinephone IP is 172.25.1.128, open a terminal and launch: **sudo  mount -o remount,rw /**
 

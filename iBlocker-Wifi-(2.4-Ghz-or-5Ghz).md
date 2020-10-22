@@ -3,6 +3,7 @@
 **/etc/hostapd/hostapd.conf for 2.4 GHz:**
 
 --------------------------//--------------------------
+
 interface=wlan0
 
 driver=nl80211
@@ -35,9 +36,11 @@ rsn_pairwise=CCMP
 
 
 
+
 **/etc/hostapd/hostapd.conf for 5 GHz:**
 
 --------------------------//--------------------------
+
 
 interface=wlan0
 

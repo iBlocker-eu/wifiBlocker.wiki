@@ -37,6 +37,8 @@ rsn_pairwise=CCMP
 
 
 
+
+
 **/etc/hostapd/hostapd.conf for 5 GHz:**
 
 --------------------------//--------------------------

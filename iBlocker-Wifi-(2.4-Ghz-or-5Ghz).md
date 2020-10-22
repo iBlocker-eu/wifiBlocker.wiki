@@ -1,7 +1,7 @@
 **iBlocker could have AP in 2.4 Ghz or 5 Ghz. /etc/hostapd/hostapd.conf for each freq are below:**
 
 **/etc/hostapd/hostapd.conf for 2.4 GHz:**
-#Comment This is the name of the WiFi interface we configured above
+##Comment This is the name of the WiFi interface we configured above
 interface=wlan0
 # Use the nl80211 driver with the brcmfmac driver
 driver=nl80211

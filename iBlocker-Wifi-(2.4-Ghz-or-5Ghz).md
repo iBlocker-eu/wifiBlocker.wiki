@@ -1,6 +1,7 @@
 **iBlocker could have AP in 2.4 Ghz or 5 Ghz. /etc/hostapd/hostapd.conf for each freq are below (between ---//---):**
 
 **/etc/hostapd/hostapd.conf for 2.4 GHz:**
+
 --------------------------//--------------------------
 interface=wlan0
 
@@ -29,11 +30,13 @@ wpa_key_mgmt=WPA-PSK
 wpa_passphrase=test1234
 
 rsn_pairwise=CCMP
+
 --------------------------//--------------------------
 
 
 
 **/etc/hostapd/hostapd.conf for 5 GHz:**
+
 --------------------------//--------------------------
 
 interface=wlan0
@@ -63,4 +66,5 @@ wpa_key_mgmt=WPA-PSK
 wpa_passphrase=test1234
 
 rsn_pairwise=CCMP
+
 --------------------------//--------------------------

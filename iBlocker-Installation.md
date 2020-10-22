@@ -19,3 +19,7 @@ Enjoy!
 ![](https://www.2transfer.eu/github/pics/firstpage.JPG)
 
 
+PS: Incoming traffic to iBlocker from all countries IP ranges **is it NOT blocked**; user has to block it, list of countries available at https://github.com/iBlocker-eu/iBlocker/blob/master/bulk-block-countries.txt
+
+
+

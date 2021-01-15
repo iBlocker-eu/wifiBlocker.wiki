@@ -12,6 +12,6 @@ User should go to **Block ADS Menu** and press "**Check Access**" button, then i
 
 ![](https://www.2transfer.eu/github/pics/access_IPv6.JPG)
 
-The user can create a **txt file** with those accessed websites and **blocked them via Block ADS Menu**:
+The user can create a **txt file** with those accessed websites and **block them via Block ADS Menu**:
 
 ![](https://www.2transfer.eu/github/pics/block_ADS.JPG)

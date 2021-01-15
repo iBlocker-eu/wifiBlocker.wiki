@@ -2,14 +2,14 @@ User can block Internet access for wlan0, which means that all devices attached 
 
 Declare a time-interval:
 
-https://www.2transfer.eu/github/pics/timetable_SAVE.JPG
+![](https://www.2transfer.eu/github/pics/timetable_SAVE.JPG)
 
 
 Check the time-interval:
 
-https://www.2transfer.eu/github/pics/timetable_CHECK.JPG
+![](https://www.2transfer.eu/github/pics/timetable_CHECK.JPG)
 
 
 Reset the time-interval:
 
-https://www.2transfer.eu/github/pics/timetable-RESET.JPG
+![](https://www.2transfer.eu/github/pics/timetable-RESET.JPG)

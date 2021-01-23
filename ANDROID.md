@@ -1,6 +1,6 @@
 Transfer Android files to your **iBlocker** or to an **attached USB harddrive**:
 
-1. First make sure you have the following packages installed in your system.
+1. First make sure you have the following packages installed in your system:
 **sudo apt-get install -y jmtpfs mtp-tools**
 
 2. Connect your phone as MTP device and type the following command in your terminal:

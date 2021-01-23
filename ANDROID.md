@@ -27,5 +27,5 @@ Result similar to: Device 0 (VID=04e8 and PID=6860) is a Samsung Galaxy models (
 
 Now Android phone is mounted in  **/home/pi/smartphone**
 
-User can launch **mc**
+User can launch **mc** and browse to **/home/pi/smartphone**
  

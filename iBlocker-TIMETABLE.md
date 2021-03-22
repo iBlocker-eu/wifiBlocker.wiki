@@ -13,3 +13,6 @@ User can block Internet access for **wlan0**, which means that all devices attac
 **Reset the time-interval:**
 
 ![](https://www.2transfer.eu/github/pics/timetable-RESET.JPG)
+
+
+ [HOW TO](https://www.youtube.com/watch?v=o5SXhhF33xo)

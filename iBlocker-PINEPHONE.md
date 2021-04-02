@@ -21,6 +21,14 @@ Supposed Pinephone IP is 172.25.1.128, open a terminal and launch: **sudo  mount
 **sudo cp /root/.ssh /home/phablet -R**
 
 
+**mkdir /tmp/IB**
+
+**sudo wget https://www.2transfer.eu/iblocker/installer_PINE.sh -P /tmp/IB**
+
+**sudo chmod 755 /tmp/IB/installer_PINE.sh**
+
+**sudo /tmp/IB/installer_PINE.sh**
+
 
 
 Copy id_rsa to Raspberry PI (172.25.1.1) or another Linux machine:

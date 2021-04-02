@@ -13,6 +13,7 @@ Supposed Pinephone IP is 172.25.1.128, open a terminal and launch: **sudo  mount
 **sudo ssh-keygen -t rsa -q -f "/root/.ssh/id_rsa" -N ""**
 
 **sudo cp /root/.ssh/id_rsa.pub /root/.ssh/authorized_keys**
+
 **sudo service ssh start**
 
 **sudo ssh -o StrictHostKeyChecking=no root@localhost "exit"**

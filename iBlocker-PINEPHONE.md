@@ -39,3 +39,9 @@ From PI or Linux, user can ssh to iBlocker PINEPHONE:
 
 **ssh -i  /tmp/id_rsa root@172.25.1.128**
 
+
+Disable power management (Mobian and Ubuntu Touch):
+**sudo systemctl mask sleep.target suspend.target hibernate.target hybrid-sleep.target**
+
+Enable power management: 
+**sudo systemctl unmask sleep.target suspend.target hibernate.target hybrid-sleep.target**

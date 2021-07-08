@@ -1,15 +1,47 @@
-**Backup microSD card on a Linux:**
+# **Backup microSD card on a Linux:**
 
 Supposed the microSD is detected as /dev/sdc: **sudo dd bs=4M if=/dev/sdc of=iBlocker_OPEN.img**
 
 Supposed the microSD is detected as /dev/mmcblk0:  **sudo dd bs=4M if=/dev/mmcblk0 of=iBlocker_OPEN.img**
 
+---------------------//--------------------
 
-**Write .img file to a formatted microSD card, under Linux: **
 
-Supposed the microSD is detected as /dev/sdc: **sudo dd if=IBlocker.img of=/dev/sdc bs=4M**
+# **Write .img file to a formatted microSD card, under Linux:**
 
-Supposed the microSD is detected as /dev/mmcblk0:  **sudo dd if=IBlocker.img of=/dev/mmcblk0 bs=4M**
+Supposed the microSD is detected as /dev/sdc: **sudo dd if=iBlocker.img of=/dev/sdc bs=4M**
 
+Supposed the microSD is detected as /dev/mmcblk0:  **sudo dd if=iBlocker.img of=/dev/mmcblk0 bs=4M**
+
+---------------------//--------------------
+
+
+# **Change iBlocker system date and time:**
+
+**sudo date -s "Wed Nov 29 20:29:32 GMT 2018"**
+
+---------------------//--------------------
+
+# Mount an .img file
+
+Check .img command: **fdisk -l iBlocker_OPEN.img**
+
+**fdisk -l iBlocker_OPEN.img**
+
+....
+
+Device                     Boot       Start       End      Sectors    Size    Id     Type
+
+iBlocker_OPEN.img1        8192  532479  524288  256M  c W95 FAT32 (LBA)
+
+iBlocker_OPEN.img2      **532480** 7804927 7272448  3.5G 83 Linux
+
+
+
+Calculation: **532480 x 512 = 272629760**
+
+Mount command: **mount -o loop,rw,sync,offset=272629760 iBlockerPi3_VPN_disabled_13MAR2020.img /tmp/media/ -t auto**
+
+---------------------//--------------------
 
 

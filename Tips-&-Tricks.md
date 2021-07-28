@@ -40,7 +40,7 @@ iBlocker_OPEN.img2      **532480** 7804927 7272448  3.5G 83 Linux
 
 Calculation: **532480 x 512 = 272629760**
 
-Mount command: **mount -o loop,rw,sync,offset=272629760 iBlockerPi3_VPN_disabled_13MAR2020.img /tmp/media/ -t auto**
+Mount command: **mount -o loop,rw,sync,offset=272629760 iBlocker_OPEN.img /tmp/media/ -t auto**
 
 ---------------------//--------------------
 

@@ -9,12 +9,12 @@
 
 1. Launch **dmesg -wT** and connect the modem to iBlocker (via USB cable)
 
-**Result:**  usb 1-1.3: New USB device found, idVendor=1782, idProduct=4d12, bcdDevice= 0.00
+**Result:**  usb 1-1.3: New USB device found, idVendor=**1782**, idProduct=**4d12**, bcdDevice= 0.00
 
 
 2. Check that below line in **L610_linux_driver.sh** contains correct **idVendor**  and **idProduct**
 
-echo "1782 4d11" >  /sys/bus/usb-serial/drivers/generic/new_id
+echo "**1782 4d11**" >  /sys/bus/usb-serial/drivers/generic/new_id
 
 
 3. Launch **L610_linux_driver.sh** -> **eth1** interface would be available

@@ -1,3 +1,3 @@
-* Install on Pi
+# * Install on Pi
 
-* Install on Debian
+# * Install on Debian

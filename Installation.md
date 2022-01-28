@@ -55,7 +55,7 @@ PS: Incoming traffic to iBlocker from all countries IP ranges **is it NOT blocke
 
 
 # * iBlocker PARANOID (BULLSEYE)
-1. Download the https://www.2transfer.eu/iblocker/iBlocker_Paranoid_BULLSEYE.zip
+1. Download the https://www.2transfer.eu/iblocker/iBlocker_PARANOID_BULLSEYE.zip
 
 2. Unzip it and write the .img file on a microSD card (min 4GB, Class 10), using  **Win32DiskImager** on Windows or **Etcher** for Linux.
 

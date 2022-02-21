@@ -14,6 +14,11 @@ Supposed the microSD is detected as /dev/sdc: **sudo dd if=iBlocker.img of=/dev/
 Supposed the microSD is detected as /dev/mmcblk0:  **sudo dd if=iBlocker.img of=/dev/mmcblk0 bs=4M**
 
 ---------------------//--------------------
+# **Create a .zip archive in Linux:**
+ **zip iBlocker_Paranoid_BULLSEYE.zip iBlocker_Paranoid_BULLSEYE.img**
+
+---------------------//--------------------
+
 
 
 # **Change iBlocker system date and time:**

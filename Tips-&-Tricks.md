@@ -15,7 +15,7 @@ Supposed the microSD is detected as /dev/mmcblk0:  **sudo dd if=iBlocker.img of=
 
 ---------------------//--------------------
 # **Create a .zip archive in Linux (from file):**
- **zip iBlocker_Paranoid_BULLSEYE.zip iBlocker_Paranoid_BULLSEYE.img**
+ **zip iBlocker_Paranoid_BULLSEYE.zip iBlocker_PARANOID_BULLSEYE.img**
 
 ---------------------//--------------------
 

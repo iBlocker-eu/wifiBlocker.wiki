@@ -60,7 +60,7 @@ PS: Incoming traffic to iBlocker from all countries IP ranges **is it NOT blocke
 2. Unzip it and write the .img file on a microSD card (min 4GB, Class 10), using  **Win32DiskImager** on Windows or **Etcher** for Linux.
 
 Write img on a new SD card via **dd** command (format card before):
-**sudo dd if=iBlocker_Paranoid_BULLSEYE.img of=/dev/sdb bs=4M**
+**sudo dd if=iBlocker_PARANOID_BULLSEYE.img of=/dev/sdb bs=4M**
 in case microSD card is detected as /dev/sdb,  or /dev/mmcblk0
 
 3. Insert card in PI4, power on and in a minute the iBlocker_PARANOID Wifi (SSID) would be available; use network passphrase=**test1234** to attach to it.

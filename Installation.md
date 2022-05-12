@@ -1,22 +1,22 @@
-# * iBlocker OPEN (BUSTER)
+# * wifiBlocker OPEN (BUSTER)
 
 1. Download the **https://www.2transfer.eu/iblocker/iBlocker_OPEN.zip**
 
 2. Unzip it and write the .img file on a microSD card (min 4GB, Class 10), using **Win32DiskImager** on Windows or **Etcher** for Linux.
 
-Write img on a new SD card via dd command (format card before): **sudo dd if=iBlocker_OPEN.img of=/dev/sdb bs=4M** in case microSD card is detected as **/dev/sdb**, or /dev/mmcblk0
+Write img on a new SD card via dd command (format card before): **sudo dd if=wifiBlocker_OPEN.img of=/dev/sdb bs=4M** in case microSD card is detected as **/dev/sdb**, or /dev/mmcblk0
 
-3. Insert card in PI4, power on and in a minute the **iBlocker* Wifi (SSID)** would be available; use network passphrase=**test1234** to attach to it.
+3. Insert card in PI4, power on and in a minute the **wifiBlocker* Wifi (SSID)** would be available; use network passphrase=**test1234** to attach to it.
 Load **http://172.25.1.1** in your browser (**username/pass=iblocker/test1234**)
 Enjoy!
 
-PS: Incoming traffic to iBlocker from all countries IP ranges **is it NOT blocked**; user has to block it, list of countries available at [https://github.com/iBlocker-eu/iBlocker/blob/master/bulk-block-countries.txt](https://github.com/iBlocker-eu/iBlocker/blob/master/bulk-block-countries.txt)
+PS: Incoming traffic to wifiBlocker from all countries IP ranges **is it NOT blocked**; user has to block it, list of countries available at [https://github.com/iBlocker-eu/iBlocker/blob/master/bulk-block-countries.txt](https://github.com/iBlocker-eu/iBlocker/blob/master/bulk-block-countries.txt)
 
 
 --------------------------//----------------------------
 
 
-# * iBlocker PARANOID (BUSTER)
+# * wifiBlocker PARANOID (BUSTER)
 1. Download the https://www.2transfer.eu/iblocker/Paranoid.zip
 
 2. Unzip it and write the .img file on a microSD card (min 4GB, Class 10), using  **Win32DiskImager** on Windows or **Etcher** for Linux.
@@ -25,49 +25,49 @@ Write img on a new SD card via **dd** command (format card before):
 **sudo dd if=Paranoid.img of=/dev/sdb bs=4M**
 in case microSD card is detected as /dev/sdb,  or /dev/mmcblk0
 
-3. Insert card in PI4, power on and in a minute the iBlocker_PARANOID Wifi (SSID) would be available; use network passphrase=**test1234** to attach to it.
+3. Insert card in PI4, power on and in a minute the wifiBlocker_PARANOID Wifi (SSID) would be available; use network passphrase=**test1234** to attach to it.
 4. Load http://172.25.1.1 in your browser (username/pass=**iblocker/test1234**)
 5. Enjoy!
 
-PS: **Incoming traffic to iBlocker from all countries IP ranges is blocked**; outgoing traffic is allowed, so the user has no impact on browsing any website. User should unblock needed countries in case would like to allow access from those countries to his iBlocker.
+PS: **Incoming traffic to wifiBlocker from all countries IP ranges is blocked**; outgoing traffic is allowed, so the user has no impact on browsing any website. User should unblock needed countries in case would like to allow access from those countries to his iBlocker.
 
 ![](https://www.2transfer.eu/github/pics/unblock_country.JPG)
 
 
 --------------------------//----------------------------
 
-# * iBlocker OPEN (BULLSEYE)
+# * wifiBlocker OPEN (BULLSEYE)
 
 1. Download the **https://www.2transfer.eu/iblocker/iBlocker_OPEN_BULLSEYE.zip**
 
 2. Unzip it and write the .img file on a microSD card (min 4GB, Class 10), using **Win32DiskImager** on Windows or **Etcher** for Linux.
 
-Write img on a new SD card via dd command (format card before): **sudo dd if=iBlocker_OPEN_BULLSEYE.img of=/dev/sdb bs=4M** in case microSD card is detected as **/dev/sdb**, or /dev/mmcblk0
+Write img on a new SD card via dd command (format card before): **sudo dd if=wifiBlocker_OPEN_BULLSEYE.img of=/dev/sdb bs=4M** in case microSD card is detected as **/dev/sdb**, or /dev/mmcblk0
 
-3. Insert card in PI4, power on and in a minute the **iBlocker* Wifi (SSID)** would be available; use network passphrase=**test1234** to attach to it.
+3. Insert card in PI4, power on and in a minute the **wifiBlocker* Wifi (SSID)** would be available; use network passphrase=**test1234** to attach to it.
 Load **http://172.25.1.1** in your browser (**username/pass=iblocker/test1234**)
 Enjoy!
 
-PS: Incoming traffic to iBlocker from all countries IP ranges **is it NOT blocked**; user has to block it, list of countries available at [https://github.com/iBlocker-eu/iBlocker/blob/master/bulk-block-countries.txt](https://github.com/iBlocker-eu/iBlocker/blob/master/bulk-block-countries.txt)
+PS: Incoming traffic to wifiBlocker from all countries IP ranges **is it NOT blocked**; user has to block it, list of countries available at [https://github.com/iBlocker-eu/iBlocker/blob/master/bulk-block-countries.txt](https://github.com/iBlocker-eu/iBlocker/blob/master/bulk-block-countries.txt)
 
 
 --------------------------//----------------------------
 
 
-# * iBlocker PARANOID (BULLSEYE)
+# * wifiBlocker PARANOID (BULLSEYE)
 1. Download the https://www.2transfer.eu/iblocker/iBlocker_PARANOID_BULLSEYE.zip
 
 2. Unzip it and write the .img file on a microSD card (min 4GB, Class 10), using  **Win32DiskImager** on Windows or **Etcher** for Linux.
 
 Write img on a new SD card via **dd** command (format card before):
-**sudo dd if=iBlocker_PARANOID_BULLSEYE.img of=/dev/sdb bs=4M**
+**sudo dd if=wifiBlocker_PARANOID_BULLSEYE.img of=/dev/sdb bs=4M**
 in case microSD card is detected as /dev/sdb,  or /dev/mmcblk0
 
-3. Insert card in PI4, power on and in a minute the iBlocker_PARANOID Wifi (SSID) would be available; use network passphrase=**test1234** to attach to it.
+3. Insert card in PI4, power on and in a minute the wifiBlocker_PARANOID Wifi (SSID) would be available; use network passphrase=**test1234** to attach to it.
 4. Load http://172.25.1.1 in your browser (username/pass=**iblocker/test1234**)
 5. Enjoy!
 
-PS: **Incoming traffic to iBlocker from all countries IP ranges is blocked**; outgoing traffic is allowed, so the user has no impact on browsing any website. User should unblock needed countries in case would like to allow access from those countries to his iBlocker.
+PS: **Incoming traffic to wifiBlocker from all countries IP ranges is blocked**; outgoing traffic is allowed, so the user has no impact on browsing any website. User should unblock needed countries in case would like to allow access from those countries to his wifiBlocker.
 
 ![](https://www.2transfer.eu/github/pics/unblock_country.JPG)
 
@@ -87,14 +87,14 @@ Or in Linux, write img on a new SD card via dd command (format card before): **s
 
 5. **sudo /tmp/IB/installer.sh**
 
-After installation is finished (Pi3/Pi4 reboot), **iBlocker_ Wifi (SSID)** would be available; use network passphrase=**test1234** to attach to it, then load http://172.25.1.1 in your browser (username/pass=**iblocker/test1234**)
+After installation is finished (Pi3/Pi4 reboot), **wifiBlocker_ Wifi (SSID)** would be available; use network passphrase=**test1234** to attach to it, then load http://172.25.1.1 in your browser (username/pass=**iblocker/test1234**)
 
 Enjoy!
 
 ![](https://www.2transfer.eu/github/pics/firstpage.JPG)
 
 
-PS: Incoming traffic to iBlocker from all countries IP ranges **is it NOT blocked**; user has to block it, list of countries available at https://github.com/iBlocker-eu/iBlocker/blob/master/bulk-block-countries.txt
+PS: Incoming traffic to wifiBlocker from all countries IP ranges **is it NOT blocked**; user has to block it, list of countries available at https://github.com/iBlocker-eu/iBlocker/blob/master/bulk-block-countries.txt
 
 
 --------------------------//----------------------------
@@ -123,7 +123,7 @@ and a **reboot**.
 
 **sudo /tmp/IB/installer_DEBIAN.sh**
 
-After installation is done (PC reboot), iBlocker_OPEN Wifi (SSID) would be available; use network passphrase=**test1234** to attach to it, then load **http://172.25.1.1** in your browser (username/pass=**iblocker/test1234**)
+After installation is done (PC reboot), wifiBlocker_OPEN Wifi (SSID) would be available; use network passphrase=**test1234** to attach to it, then load **http://172.25.1.1** in your browser (username/pass=**iblocker/test1234**)
 
 
 *

@@ -57,7 +57,7 @@ From browser access **http://172.25.1.1**   and select menu **Config->Configure 
 Then add your IPSEC_PSK **Pre Shared Key**, **Username**, **Password** and **External_IP** (type in browser "**what is my ip**", or you can use a hostname as my.machine.com).
 
 
-HELP available at http://iblocker.freemyip.com/piwall/HELP/vpn_help.html
+HELP available at http://wifiblocker.freemyip.com/piwall/HELP/vpn_help.html
 
 
 
@@ -66,7 +66,7 @@ HELP available at http://iblocker.freemyip.com/piwall/HELP/vpn_help.html
 --------------------------//----------------------------
 
 # TIMETABLE
-User can block Internet access for **wlan0**, which means that all devices attached via Wifi to **iBlocker Access Point**,  won't have access to Internet for specified time-interval:
+User can block Internet access for **wlan0**, which means that all devices attached via Wifi to **wifiBlocker Access Point**,  won't have access to Internet for specified time-interval:
 
 **Declare a time-interval:**
 
@@ -90,7 +90,7 @@ User can block Internet access for **wlan0**, which means that all devices attac
 
 # CHECK ACCESS
 
-User can check the websites accessed by the devices attached to Internet via the **iBlocker Access Point**:
+User can check the websites accessed by the devices attached to Internet via the **wifiBlocker Access Point**:
 
 
 User should go to **Block ADS Menu** and press "**Check Access**" button, then insert the device **IPv4** or **IPv6** address:
@@ -140,7 +140,7 @@ and external access **from** those IP ranges would be blocked.
 
 # Backup Smartphone (Android)
 
-Transfer Android files to your **iBlocker** or to an **attached USB harddrive**:
+Transfer Android files to your **wifiBlocker** or to an **attached USB harddrive**:
 
 1. First make sure you have the following packages installed in your system:
 **sudo apt-get install -y jmtpfs mtp-tools**

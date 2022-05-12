@@ -1,4 +1,4 @@
-**iBlocker could have AP in 2.4 Ghz or 5 Ghz. /etc/hostapd/hostapd.conf for each freq are below (between ---//---):**
+**wifiBlocker could have AP in 2.4 Ghz or 5 Ghz. /etc/hostapd/hostapd.conf for each freq are below (between ---//---):**
 
 **/etc/hostapd/hostapd.conf for 2.4 GHz:**
 
@@ -8,7 +8,7 @@ interface=wlan0
 
 driver=nl80211
 
-ssid=iBlocker_PARANOID_BLACK
+ssid=wifiBlocker_PARANOID_BLACK
 
 **hw_mode=g**
 
@@ -48,7 +48,7 @@ interface=wlan0
 
 driver=nl80211
 
-ssid=iBlocker_PARANOID_BLACK
+ssid=wifiBlocker_PARANOID_BLACK
 
 **hw_mode=a**
 

@@ -48,5 +48,18 @@ Calculation: **532480 x 512 = 272629760**
 Mount command: **mount -o loop,rw,sync,offset=272629760 iBlocker_OPEN.img /tmp/media/ -t auto**
 
 ---------------------//--------------------
+# Decompress .xz archive
+xz --decompress 2022-04-04-raspios-bullseye-armhf-lite.img.xz
 
+---------------------//--------------------
+
+# Archive a folder
+
+To create a .tar.gz from folder: **tar -czvf IBlocker.tar.gz /tmp/folder**
+
+---------------------//--------------------
+
+# Untar a .tar.gz file
+
+Decompress a .tar.gz archive: **tar -xvzf IBlocker.tar.gz**
 

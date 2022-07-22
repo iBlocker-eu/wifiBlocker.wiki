@@ -49,6 +49,8 @@ Mount command: **mount -o loop,rw,sync,offset=272629760 iBlocker_OPEN.img /tmp/m
 
 ---------------------//--------------------
 # Decompress .xz archive
+gzip -d 2022-04-04-raspios-bullseye-armhf-lite.img.xz
+
 xz --decompress 2022-04-04-raspios-bullseye-armhf-lite.img.xz
 
 ---------------------//--------------------

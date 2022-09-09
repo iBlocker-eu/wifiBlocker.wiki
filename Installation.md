@@ -45,9 +45,9 @@ Or in Linux, write img on a new SD card via dd command (format card before): **s
 
 3. **sudo wget https://www.2transfer.eu/iblocker/installer_iblocker_BULLSEYE.sh -P /tmp/IB**
 
-4. **sudo chmod 755 /tmp/IB/installer_iblocker_BULLSEYE.sh
+4. **sudo chmod 755 /tmp/IB/installer_iblocker_BULLSEYE.sh**
 
-5. **sudo /tmp/IB/installer_iblocker_BULLSEYE.sh
+5. **sudo /tmp/IB/installer_iblocker_BULLSEYE.sh**
 
 After installation is finished (Pi4 reboot), **wifiBlocker_ Wifi (SSID)** would be available; use network passphrase=**test1234** to attach to it, then load http://172.25.1.1 in your browser (username/pass=**iblocker/test1234**)
 

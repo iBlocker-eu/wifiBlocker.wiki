@@ -61,6 +61,7 @@ echo "6" > /sys/class/gpio/export
 sleep 0.1
 echo "out" > /sys/class/gpio/gpio6/direction
 echo "0" > /sys/class/gpio/gpio6/value
+
 ---------------------------//------------------------------
 
 
@@ -95,6 +96,7 @@ and below files are generated:
 -rw-r--r-- 1 root     root         0 May  2 20:00 Module.symvers
 -rw-r--r-- 1 root     root      4264 May  2 20:00 simcom_wwan.mod.o
 -rw-r--r-- 1 root     root     10400 May  2 20:00 simcom_wwan.ko
+
 ---------------------------//------------------------------
 
 
@@ -156,31 +158,15 @@ depmod
 ---------------------------//------------------------------
 
 root@iBlocker:/home/iblocker/simcom# cat /etc/rc.local
-#!/bin/sh -e
-#
-# rc.local
-#
-# This script is executed at the end of each multiuser runlevel.
-# Make sure that the script will "exit 0" on success or any other
-# value on error.
-#
-# In order to enable or disable this script just change the execution
-# bits.
-#
-# By default this script does nothing.
-
-# Print the IP address
 _IP=$(hostname -I) || true
 if [ "$_IP" ]; then
   printf "My IP address is %s\n" "$_IP"
 fi
 sudo insmod /home/iblocker/simcom/simcom_wwan.ko
 
-# Added by hwdsl2 VPN script
 (sleep 15
 service ipsec restart
 service xl2tpd restart
-##### echo 1 > /proc/sys/net/ipv4/ip_forward
 )&
 exit 0
 

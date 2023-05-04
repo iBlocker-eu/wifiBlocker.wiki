@@ -21,7 +21,7 @@ sudo make
 
 sudo insmod /home/iblocker/simcom/simcom_wwan.ko
 
-sudo lsmod | grep -i wwan    - this command should be added in /etc/rc.local before exit 0, or in /etc/modules-load.d/
+sudo lsmod | grep -i wwan    - this command should be added in /etc/rc.local before exit 0.
 
 simcom_wwan            16384  0
 
@@ -36,9 +36,8 @@ simcom_wwan            16384  0
 
 sh /usr/lib/cgi-bin/modem/AT/sim7600_4G_hat_init
 
-### sim7600_4G_hat_init is used when Simcom modem is inserted in GPIO of Pi4
 
-
+--- sim7600_4G_hat_init is used when Simcom modem is inserted in GPIO of Pi4---
 
 * 5. Launch installer_iblocker_BULLSEYE_MODEM.sh 
 As user iblocker, ssh to Pi4, then create folder: mkdir /tmp/IB
@@ -49,7 +48,8 @@ sudo chmod 755 /tmp/IB/installer_iblocker_BULLSEYE_MODEM.sh
 
 sudo /tmp/IB/installer_iblocker_BULLSEYE_MODEM.sh 
 
-#######################################################################################################
+---------------------------//------------------------------
+
 sim7600_4G_hat_init content below:
 
 
@@ -61,11 +61,11 @@ echo "6" > /sys/class/gpio/export
 sleep 0.1
 echo "out" > /sys/class/gpio/gpio6/direction
 echo "0" > /sys/class/gpio/gpio6/value
+---------------------------//------------------------------
 
 
-#######################################################################################################
+---------------------------//------------------------------
 
-#######################################################################################################
 **SECTION A:**
 Install a new kernel and then compile the driver 
 
@@ -95,10 +95,15 @@ and below files are generated:
 -rw-r--r-- 1 root     root         0 May  2 20:00 Module.symvers
 -rw-r--r-- 1 root     root      4264 May  2 20:00 simcom_wwan.mod.o
 -rw-r--r-- 1 root     root     10400 May  2 20:00 simcom_wwan.ko
-###########################################################################################################
+---------------------------//------------------------------
 
 
-##################### Compile SIMCOM DRIVER ##############################################################
+
+---------------------------//------------------------------
+
+
+Compile SIMCOM DRIVER 
+
 iblocker@iBlocker:~/simcom $ sudo make clean
 rm -rf *.o *~ core .depend .*.cmd *.ko *.mod.c .tmp_versions Module.* modules.order
 iblocker@iBlocker:~/simcom $ sudo make
@@ -145,9 +150,10 @@ mkdir -p /lib/modules/`uname -r`/kernel/drivers/net/usb/
 cp -f simcom_wwan.ko /lib/modules/`uname -r`/kernel/drivers/net/usb/
 depmod
 
+---------------------------//------------------------------
 
-############################################################################################################
 
+---------------------------//------------------------------
 
 root@iBlocker:/home/iblocker/simcom# cat /etc/rc.local
 #!/bin/sh -e
@@ -178,5 +184,5 @@ service xl2tpd restart
 )&
 exit 0
 
-##################################################################################################
+---------------------------//------------------------------
 

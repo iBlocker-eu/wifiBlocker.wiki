@@ -1,9 +1,10 @@
 **SPECS:**
 Pi4, Kernel 5.15.84-v8+
+
 LTE Modem SIM7600X 4G HAT (SIM7600E-H), P/N S2-10A32-Z30H2
 
 
-* 1. Check Qualcomm's driver module file for the wwan0 it is not installed:
+* 1. Check that Qualcomm's driver module file for the wwan0 it is not installed:
 
 `lsmod | grep -i wwan`
 
@@ -189,6 +190,8 @@ root@iBlocker:/home/iblocker/simcom# cat /etc/rc.local
 `fi`
 
 `sudo insmod /home/iblocker/simcom/simcom_wwan.ko`
+
+`sh /usr/lib/cgi-bin/modem/AT/sim7600_4G_hat_init`
 
 `(sleep 15`
 

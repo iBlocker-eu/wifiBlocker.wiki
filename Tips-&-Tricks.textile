@@ -1,33 +1,38 @@
-# **Backup microSD card on a Linux:**
+**Backup microSD card on a Linux:**
 
 Supposed the microSD is detected as /dev/sdc: **sudo dd bs=4M if=/dev/sdc of=iBlocker_OPEN_BULLSEYE.img**
 
 Supposed the microSD is detected as /dev/mmcblk0:  **sudo dd bs=4M if=/dev/mmcblk0 of=iBlocker_OPEN_BULLSEYE.img**
 
+---------------------------------
 
 
-
-# **Write .img file to a formatted microSD card, under Linux:**
+**Write .img file to a formatted microSD card, under Linux:**
 
 Supposed the microSD is detected as /dev/sdc: **sudo dd if=iBlocker_OPEN_BULLSEYE.img of=/dev/sdc bs=4M**
 
 Supposed the microSD is detected as /dev/mmcblk0:  **sudo dd if=iBlocker_OPEN_BULLSEYE.img of=/dev/mmcblk0 bs=4M**
 
----------------------//--------------------
-# **Create a .zip archive in Linux (from file):**
- **zip iBlocker_Paranoid_BULLSEYE.zip iBlocker_PARANOID_BULLSEYE.img**
 
----------------------//--------------------
+---------------------------------
 
 
+ **Create a .zip archive in Linux (from file):**
+ zip iBlocker_Paranoid_BULLSEYE.zip iBlocker_PARANOID_BULLSEYE.img
 
-# **Change iBlocker system date and time:**
 
-**sudo date -s "Wed Nov 29 20:29:32 GMT 2018"**
+---------------------------------
 
----------------------//--------------------
 
-# Mount an .img file
+
+ **Change iBlocker system date and time:**
+
+sudo date -s "Wed Nov 29 20:29:32 GMT 2018"
+
+---------------------------------
+
+
+ **Mount an .img file**
 
 Check .img command: **fdisk -l iBlocker_OPEN.img**
 
@@ -47,29 +52,34 @@ Calculation: **532480 x 512 = 272629760**
 
 Mount command: **mount -o loop,rw,sync,offset=272629760 iBlocker_OPEN.img /tmp/media/ -t auto**
 
----------------------//--------------------
-# Decompress .xz archive
+---------------------------------
+
+
+**Decompress .xz archive**
 gzip -d 2022-04-04-raspios-bullseye-armhf-lite.img.xz
 
 xz --decompress 2022-04-04-raspios-bullseye-armhf-lite.img.xz
 
----------------------//--------------------
+---------------------------------
 
-# Archive a folder
+
+**Archive a folder**
 
 To create a .tar.gz from folder: **tar -czvf IBlocker.tar.gz /tmp/folder**
 
----------------------//--------------------
+---------------------------------
 
-# Untar a .tar.gz file
+
+**Untar a .tar.gz file**
 
 Decompress a .tar.gz archive: **tar -xvzf IBlocker.tar.gz**
 
----------------------//--------------------
+---------------------------------
 
-# **Monitor NW card traffic**
 
-Launch `./eth_statistics_Mb.sh wlp1s0` where wlp1s0 is your NW adapter.
+**Monitor NW card traffic**
+
+Launch **./eth_statistics_Mb.sh wlp1s0** where wlp1s0 is your NW adapter.
 
 eth_statistics_Mb.sh content is below:
 
@@ -111,10 +121,7 @@ do
 
 done
 
-
-
----------------------//--------------------
-
+---------------------
 
 
 

@@ -4,7 +4,7 @@ Supposed the microSD is detected as /dev/sdc: **sudo dd bs=4M if=/dev/sdc of=iBl
 
 Supposed the microSD is detected as /dev/mmcblk0:  **sudo dd bs=4M if=/dev/mmcblk0 of=iBlocker_OPEN_BULLSEYE.img**
 
----------------------//--------------------
+
 
 
 # **Write .img file to a formatted microSD card, under Linux:**
@@ -64,4 +64,57 @@ To create a .tar.gz from folder: **tar -czvf IBlocker.tar.gz /tmp/folder**
 # Untar a .tar.gz file
 
 Decompress a .tar.gz archive: **tar -xvzf IBlocker.tar.gz**
+
+---------------------//--------------------
+
+# **Monitor NW card traffic**
+
+Launch `./eth_statistics_Mb.sh wlp1s0` where wlp1s0 is your NW adapter.
+
+eth_statistics_Mb.sh content is below:
+
+#!/bin/bash
+
+INTERVAL="1"  # update interval in seconds
+
+if [ -z "$1" ]; then
+        echo
+        echo usage: $0 [network-interface]
+        echo
+        echo e.g. $0 eth0
+        echo
+        exit
+fi
+
+IF=$1
+
+while true
+do
+        R1=`cat /sys/class/net/$1/statistics/rx_bytes`
+        T1=`cat /sys/class/net/$1/statistics/tx_bytes`
+        sleep $INTERVAL
+        R2=`cat /sys/class/net/$1/statistics/rx_bytes`
+        T2=`cat /sys/class/net/$1/statistics/tx_bytes`
+        TBPS=`expr $T2 - $T1`
+        RBPS=`expr $R2 - $R1`
+        TKBPS=`expr $TBPS / 1024`
+        TMBPS=`expr $TBPS \* 8 / 1000`   
+	TMBPS=`expr $TMBPS / 1024`
+
+        RKBPS=`expr $RBPS / 1024`
+	RMBPS=`expr $RBPS \* 8 / 1000`   
+	RMBPS=`expr $RMBPS / 1024`
+        echo "TX $1: $TKBPS kB/s RX $1: $RKBPS kB/s"
+	echo "TX $1: $TMBPS Mb/s   RX $1: $RMBPS Mb/s"
+	date 
+        echo "###########################################"
+
+done
+
+
+
+---------------------//--------------------
+
+
+
 

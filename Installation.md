@@ -36,7 +36,7 @@ PS: **Incoming traffic to wifiBlocker from all countries IP ranges is blocked**;
 
 --------------------------//----------------------------
 
-# * Install from script on Pi 
+# * Install from script on Pi (UNDER_DEV)
 1. Download Raspberry Pi OS (32-bit) Lite (Minimal image based on Debian Buster - [Download](https://www.raspberrypi.org/downloads/raspberry-pi-os/)  )  and flash it to microSD card (**min 4GB, Class 10**), using **Win32DiskImager** on Windows or **Etcher** for Linux.
 Or in Linux, write img on a new SD card via dd command (format card before): **sudo dd if=2022-09-06-raspios-bullseye-armhf-lite.img of=/dev/sdb bs=4M** in case microSD card is detected as /dev/sdb, or /dev/mmcblk0
 *During OS installation you are asked to create a new user, please create user=iblocker and pass=test1234 (Pass could be changed after finishing the installation)

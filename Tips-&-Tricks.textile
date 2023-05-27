@@ -131,3 +131,9 @@ du -sh /var/log
 ---------------------
 
 
+**Empty a log file**
+cat /dev/null > /var/log/auth.log
+
+---------------------
+
+

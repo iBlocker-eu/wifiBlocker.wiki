@@ -141,3 +141,9 @@ cat /dev/null > /var/log/auth.log
 curl https://ipinfo.io/ip
 
 ---------------------
+
+**Clean space on iBlocker**
+
+sudo apt-get autoremove
+sudo apt-get clean
+---------------------

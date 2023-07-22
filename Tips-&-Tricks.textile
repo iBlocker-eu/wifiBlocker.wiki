@@ -146,4 +146,11 @@ curl https://ipinfo.io/ip
 
 sudo apt-get autoremove
 sudo apt-get clean
+
+---------------------
+
+**“du” -  list all the files and folders in a specific folder**
+
+du -ak | sort -nr | head -100
+
 ---------------------

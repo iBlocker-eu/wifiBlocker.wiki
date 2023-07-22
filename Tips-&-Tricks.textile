@@ -5,7 +5,7 @@ Supposed the microSD is detected as /dev/sdc: **sudo dd bs=4M if=/dev/sdc of=iBl
 Supposed the microSD is detected as /dev/mmcblk0:  **sudo dd bs=4M if=/dev/mmcblk0 of=iBlocker_OPEN_BULLSEYE.img**
 
 If you decide, for example, that your image should be exactly 2 GB, the following command will do that:
-**dd if=/dev/sdb of=iBlocker_PARANOID_BULLSEYE.img bs=1M count=2048**
+**sudo dd if=/dev/sdb of=iBlocker_PARANOID_BULLSEYE.img bs=1M count=2048**
 
 ---------------------------------
 

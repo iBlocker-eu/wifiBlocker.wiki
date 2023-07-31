@@ -74,8 +74,9 @@ and delete any certificate using below:
 certutil -D -d sql:/etc/ipsec.d  -n "IKEv2 VPN CA"
 
 
-1. Open terminal as iblocker and launch _PUBLIC_IP=wifiblocker.freemyip.com_ (replace wifiblocker... with your DNS name).
-2. As root (sudo -s) user launch below (replace wifiblocker... with your DNS name, and no spaces between below lines):
+**1. Open terminal as iblocker and launch _PUBLIC_IP=wifiblocker.freemyip.com_ (replace wifiblocker... with your DNS name).**
+
+**2. As root (sudo -s) user launch below (replace wifiblocker... with your DNS name, and no spaces between below lines):**
 
 cat > /etc/ipsec.d/ikev2.conf <<EOF
 
@@ -210,8 +211,7 @@ certutil -z <(head -c 1024 /dev/urandom) \
 
   --extKeyUsage serverAuth,clientAuth -8 "vpnclient"
 
-
-**7. Export .p12 file: **
+**7. Export .p12 file:**
 
 pk12util -d sql:/etc/ipsec.d -n "vpnclient" -o vpnclient.p12
 

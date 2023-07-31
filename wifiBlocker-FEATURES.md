@@ -237,22 +237,14 @@ certutil -L -d sql:/etc/ipsec.d
 **Response:**
 
 Certificate Nickname                                         Trust Attributes
-
-                                                            SSL,S/MIME,JAR/XPI
-
-IKEv2 VPN CA                                                 CTu,u,u
-
-89.247.196.25                                                u,u,u
-
-vpnclient                                                    u,u,u
-
-IKEv2 VPN CA                                                 CTu,u,u
+                                                             SSL,S/MIME,JAR/XPI
 
 IKEv2 VPN CA                                                 CTu,u,u
 
 wifiblocker.freemyip.com                                     u,u,u
 
 vpnclient                                                    u,u,u
+
 
 
 **9. (Important) Restart the IPsec service:** 

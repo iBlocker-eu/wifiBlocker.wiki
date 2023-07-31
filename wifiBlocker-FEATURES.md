@@ -68,7 +68,7 @@ HELP available at http://wifiblocker.freemyip.com/piwall/HELP/vpn_help.html
 1. Open terminal as iblocker and PUBLIC_IP=wifiblocker.freemyip.com (replace wifiblocker... with your DNS name).
 2. As iblocker user launch (replace wifiblocker... with your DNS name):
 
-cat > /etc/ipsec.d/ikev2.conf <<EOF
+sudo cat > /etc/ipsec.d/ikev2.conf <<EOF
 
 conn ikev2-cp
 

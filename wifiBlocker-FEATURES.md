@@ -74,7 +74,7 @@ and delete any certificate using below:
 certutil -D -d sql:/etc/ipsec.d  -n "IKEv2 VPN CA"
 
 
-1. Open terminal as iblocker and PUBLIC_IP=wifiblocker.freemyip.com (replace wifiblocker... with your DNS name).
+1. Open terminal as iblocker and launch _PUBLIC_IP=wifiblocker.freemyip.com_ (replace wifiblocker... with your DNS name).
 2. As root (sudo -s) user launch below (replace wifiblocker... with your DNS name, and no spaces between below lines):
 
 cat > /etc/ipsec.d/ikev2.conf <<EOF

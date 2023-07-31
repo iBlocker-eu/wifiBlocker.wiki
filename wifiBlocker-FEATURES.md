@@ -230,8 +230,8 @@ pk12util: PKCS12 EXPORT SUCCESSFUL
 
 certutil -L -d sql:/etc/ipsec.d -n "IKEv2 VPN CA" -a -o ca.cer
 
+**9. To check database launch below**
 
-**9. To check database launch below: **
 certutil -L -d sql:/etc/ipsec.d
 
 **Response:**
@@ -245,13 +245,11 @@ wifiblocker.freemyip.com                                     u,u,u
 
 vpnclient                                                    u,u,u
 
-
-
-**9. (Important) Restart the IPsec service:** 
+**10. (Important) Restart the IPsec service:**
 
 service ipsec restart
 
-**10. Configure IKEv2 VPN clients:**
+**11. Configure IKEv2 VPN clients:**
 
 https://github.com/hwdsl2/setup-ipsec-vpn/blob/master/docs/ikev2-howto.md#configure-ikev2-vpn-clients
 

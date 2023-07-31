@@ -75,7 +75,8 @@ if ! grep -qs '^include /etc/ipsec\.d/\*\.conf$' /etc/ipsec.conf; then
 
 fi
 
-** Check database with below command (as root: sudo -s):**
+**Check database with below command (as root: sudo -s):**
+
 
  certutil -L -d sql:/etc/ipsec.d
 
@@ -258,6 +259,8 @@ vpnclient                                                    u,u,u
 **10. (Important) Restart the IPsec service:**
 
 service ipsec restart
+
+**Note:** please make sure that every line from /etc/ipsec.d/ikev2.conf  below line "conn ikev2-cp", starts with 2 spaces.
 
 **11. Configure IKEv2 VPN clients:**
 

@@ -66,7 +66,7 @@ HELP available at http://wifiblocker.freemyip.com/piwall/HELP/vpn_help.html
 **IKEv2 VPN SETUP**
 
 1. Open terminal as iblocker and PUBLIC_IP=wifiblocker.freemyip.com (replace wifiblocker... with your DNS name).
-2. As root (sudo -s) user launch below (replace wifiblocker... with your DNS name):
+2. As root (sudo -s) user launch below (replace wifiblocker... with your DNS name, and no spaces between below lines):
 
 cat > /etc/ipsec.d/ikev2.conf <<EOF
 
@@ -122,7 +122,7 @@ conn ikev2-cp
 
 EOF
 
-**3. For Libreswan 3.23 and newer launch below as root (sudo -s):**
+**3. For Libreswan 3.23 and newer launch below as root (sudo -s), no spaces between below lines:**
 
 cat >> /etc/ipsec.d/ikev2.conf <<EOF
 
@@ -162,7 +162,7 @@ Is this a critical extension [y/N]? N
 
 
 
-**5.  Generate VPN server certificate (replace wifiblocker... with your DNS name):**
+**5.  Generate VPN server certificate (replace wifiblocker... with your DNS name, and no spaces between below lines):**
 
 certutil -z <(head -c 1024 /dev/urandom) \
 
@@ -185,7 +185,7 @@ certutil -z <(head -c 1024 /dev/urandom) \
 
 **Note**: You may repeat this step to generate certificates for additional VPN clients, but make sure to replace every vpnclient with vpnclient2, etc. To connect multiple IKEv2 clients from behind the same NAT (e.g. home router) at the same time, you will need to generate a unique certificate for each client. 
 
-**Generate client certificate for “vpnclient”:** 
+**Generate client certificate for “vpnclient” (no spaces between below lines):** 
 
 certutil -z <(head -c 1024 /dev/urandom) \
 
@@ -214,8 +214,10 @@ Re-enter password: test#1234
 
 pk12util: PKCS12 EXPORT SUCCESSFUL
 
-Response: vpnclient.p12 is created in your folder.
+**Response: vpnclient.p12 is created in your folder.**
 
+
+8. 
 
 --------------------------//----------------------------
 

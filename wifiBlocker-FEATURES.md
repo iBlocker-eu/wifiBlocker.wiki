@@ -122,7 +122,7 @@ conn ikev2-cp
 
 EOF
 
-3. For Libreswan 3.23 and newer launch below as root (sudo -s):
+**3. For Libreswan 3.23 and newer launch below as root (sudo -s):**
 
 cat >> /etc/ipsec.d/ikev2.conf <<EOF
 
@@ -134,7 +134,7 @@ cat >> /etc/ipsec.d/ikev2.conf <<EOF
 
 EOF
 
-4. Generate Certificate Authority (CA) and VPN server certificates:
+**4. Generate Certificate Authority (CA) and VPN server certificates (no space between below lines):**
 
 certutil -z <(head -c 1024 /dev/urandom) \
 
@@ -148,7 +148,7 @@ certutil -z <(head -c 1024 /dev/urandom) \
 
 
 
-Response:
+**Response:**
 
 Generating key.  This may take a few moments...
 
@@ -162,7 +162,7 @@ Is this a critical extension [y/N]? N
 
 
 
-5.  Generate VPN server certificate (replace wifiblocker... with your DNS name):
+**5.  Generate VPN server certificate (replace wifiblocker... with your DNS name):**
 
 certutil -z <(head -c 1024 /dev/urandom) \
 
@@ -181,7 +181,41 @@ certutil -z <(head -c 1024 /dev/urandom) \
   --extSAN "dns:wifiblocker.freemyip.com"
 
 
-6.
+**6. Generate client certificate(s), then export the .p12 file that contains the client certificate, private key, and CA certificate:**
+
+**Note**: You may repeat this step to generate certificates for additional VPN clients, but make sure to replace every vpnclient with vpnclient2, etc. To connect multiple IKEv2 clients from behind the same NAT (e.g. home router) at the same time, you will need to generate a unique certificate for each client. 
+
+**Generate client certificate for “vpnclient”:** 
+
+certutil -z <(head -c 1024 /dev/urandom) \
+
+  -S -c "IKEv2 VPN CA" -n "vpnclient" \
+
+  -s "O=IKEv2 VPN,CN=vpnclient" \
+
+  -k rsa -g 3072 -v 120 \
+
+  -d sql:/etc/ipsec.d -t ",," \
+
+  --keyUsage digitalSignature,keyEncipherment \
+
+  --extKeyUsage serverAuth,clientAuth -8 "vpnclient"
+
+
+**7. Export .p12 file: **
+
+pk12util -d sql:/etc/ipsec.d -n "vpnclient" -o vpnclient.p12
+
+Response:
+
+Enter password for PKCS12 file:
+
+Re-enter password: test#1234
+
+pk12util: PKCS12 EXPORT SUCCESSFUL
+
+Response: vpnclient.p12 is created in your folder.
+
 
 --------------------------//----------------------------
 

@@ -65,7 +65,36 @@ HELP available at http://wifiblocker.freemyip.com/piwall/HELP/vpn_help.html
 
 **IKEv2 VPN SETUP**
 
+1. Open terminal as iblocker and PUBLIC_IP=wifiblocker.freemyip.com (replace wifiblocker... with your DNS name).
+2. As iblocker user launch:
+cat > /etc/ipsec.d/ikev2.conf <<EOF
 
+conn ikev2-cp
+  left=%defaultroute
+  leftcert=wifiblocker.freemyip.com
+  leftid=@wifiblocker.freemyip.com
+  leftsendcert=always
+  leftsubnet=0.0.0.0/0
+  leftrsasigkey=%cert
+  right=%any
+  rightid=%fromcert
+  rightaddresspool=192.168.43.10-192.168.43.250
+  rightca=%same
+  rightrsasigkey=%cert
+  narrowing=yes
+  dpddelay=30
+  retransmit-timeout=300s
+  dpdaction=clear
+  auto=add
+  ikev2=insist
+  rekey=no
+  pfs=no
+  ike=aes256-sha2,aes128-sha2,aes256-sha1,aes128-sha1
+  #ikev2=insist
+  phase2alg=aes_gcm-null,aes128-sha1,aes256-sha1,aes128-sha2,aes256-sha2
+  ikelifetime=24h
+  salifetime=24h
+EOF
 
 --------------------------//----------------------------
 

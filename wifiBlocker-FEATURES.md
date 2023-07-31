@@ -64,6 +64,14 @@ HELP available at http://wifiblocker.freemyip.com/piwall/HELP/vpn_help.html
 [HOW TO](https://www.youtube.com/watch?v=p1bpI7pabxU )
 
 **IKEv2 VPN SETUP**
+0. Check database with below command:
+
+ certutil -L -d sql:/etc/ipsec.d
+
+and delete any certificate using below:
+
+certutil -D -d sql:/etc/ipsec.d  -n "IKEv2 VPN CA"
+
 
 1. Open terminal as iblocker and PUBLIC_IP=wifiblocker.freemyip.com (replace wifiblocker... with your DNS name).
 2. As root (sudo -s) user launch below (replace wifiblocker... with your DNS name, and no spaces between below lines):

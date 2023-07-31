@@ -122,7 +122,34 @@ conn ikev2-cp
 
 EOF
 
-3. 
+3. For Libreswan 3.23 and newer launch below as root (sudo -s):
+
+cat >> /etc/ipsec.d/ikev2.conf <<EOF
+
+  modecfgdns="8.8.8.8 8.8.4.4"
+
+  encapsulation=yes
+
+  mobike=no
+
+EOF
+
+4. Generate Certificate Authority (CA) and VPN server certificates:
+
+certutil -z <(head -c 1024 /dev/urandom) \
+
+  -S -x -n "IKEv2 VPN CA" \
+
+  -s "O=IKEv2 VPN,CN=IKEv2 VPN CA" \
+
+  -k rsa -g 3072 -v 120 \
+
+  -d sql:/etc/ipsec.d -t "CT,," -2
+
+Response:
+
+
+5.  
 
 --------------------------//----------------------------
 

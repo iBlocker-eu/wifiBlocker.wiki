@@ -45,7 +45,7 @@ A .txt extension would be added to the file. The receiver should delete it.
 
 
 # Virtual Private Network
-**VPN SETUP**
+**X2LTP VPN SETUP**
 
 From browser access **http://172.25.1.1**   and select menu **Config->Configure VPN**:
 
@@ -62,6 +62,9 @@ HELP available at http://wifiblocker.freemyip.com/piwall/HELP/vpn_help.html
 
 
 [HOW TO](https://www.youtube.com/watch?v=p1bpI7pabxU )
+
+
+
 
 --------------------------//----------------------------
 

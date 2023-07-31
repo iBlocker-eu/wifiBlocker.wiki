@@ -146,10 +146,42 @@ certutil -z <(head -c 1024 /dev/urandom) \
 
   -d sql:/etc/ipsec.d -t "CT,," -2
 
+
+
 Response:
 
+Generating key.  This may take a few moments...
 
-5.  
+Is this a CA certificate [y/N]? y
+
+Enter the path length constraint, **enter** to skip [<0 for unlimited path]: > 
+
+Is this a critical extension [y/N]? N
+
+
+
+
+
+5.  Generate VPN server certificate (replace wifiblocker... with your DNS name):
+
+certutil -z <(head -c 1024 /dev/urandom) \
+
+  -S -c "IKEv2 VPN CA" -n "wifiblocker.freemyip.com" \
+
+  -s "O=IKEv2 VPN,CN=wifiblocker.freemyip.com" \
+
+  -k rsa -g 3072 -v 120 \
+
+  -d sql:/etc/ipsec.d -t ",," \
+
+  --keyUsage digitalSignature,keyEncipherment \
+
+  --extKeyUsage serverAuth \
+
+  --extSAN "dns:wifiblocker.freemyip.com"
+
+
+6.
 
 --------------------------//----------------------------
 

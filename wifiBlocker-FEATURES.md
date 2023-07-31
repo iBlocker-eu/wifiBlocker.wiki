@@ -217,7 +217,50 @@ pk12util: PKCS12 EXPORT SUCCESSFUL
 **Response: vpnclient.p12 is created in your folder.**
 
 
-8. 
+**8.  (For iOS clients) Export the CA certificate as ca.cer:**
+
+certutil -L -d sql:/etc/ipsec.d -n "IKEv2 VPN CA" -a -o ca.cer
+
+
+**9. To check database launch below: **
+certutil -L -d sql:/etc/ipsec.d
+
+**Response:**
+
+Certificate Nickname                                         Trust Attributes
+
+                                                            SSL,S/MIME,JAR/XPI
+
+IKEv2 VPN CA                                                 CTu,u,u
+
+89.247.196.25                                                u,u,u
+
+vpnclient                                                    u,u,u
+
+IKEv2 VPN CA                                                 CTu,u,u
+
+IKEv2 VPN CA                                                 CTu,u,u
+
+wifiblocker.freemyip.com                                     u,u,u
+
+vpnclient                                                    u,u,u
+
+
+**9. (Important) Restart the IPsec service:** 
+
+service ipsec restart
+
+**10. Configure IKEv2 VPN clients:**
+
+https://github.com/hwdsl2/setup-ipsec-vpn/blob/master/docs/ikev2-howto.md#configure-ikev2-vpn-clients
+
+WINDOWS CLIENT:
+
+https://github.com/hwdsl2/setup-ipsec-vpn/blob/master/docs/ikev2-howto.md#android
+
+
+
+
 
 --------------------------//----------------------------
 

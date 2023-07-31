@@ -65,7 +65,7 @@ HELP available at http://wifiblocker.freemyip.com/piwall/HELP/vpn_help.html
 
 **IKEv2 VPN SETUP**
 
-**0. Check database with below command:**
+**0. Check database with below command (as root: sudo -s):**
 
  certutil -L -d sql:/etc/ipsec.d
 

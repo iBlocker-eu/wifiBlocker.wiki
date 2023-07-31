@@ -150,8 +150,11 @@ cat /dev/null > /var/log/auth.log
 curl https://ipinfo.io/ip
 
 ---------------------
+
+
 **Display available and used memory**
-free -h
+free  -h
+
 ---------------------
 
 **Clean space on iBlocker**

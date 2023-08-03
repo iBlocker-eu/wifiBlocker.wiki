@@ -138,6 +138,12 @@ df -H --total /
 
 du -ak | sort -nr | head -100
 
+Free some space on iBlocker:
+
+sudo apt-get clean
+
+sudo apt autoremove
+
 ---------------------
 
 
@@ -154,16 +160,5 @@ curl https://ipinfo.io/ip
 
 **Display available and used memory**
 free  -h
-
----------------------
-
-**Clean space on iBlocker**
-
-sudo apt-get autoremove
-sudo apt-get clean
-
----------------------
-
-
 
 ---------------------

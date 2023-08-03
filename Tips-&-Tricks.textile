@@ -138,7 +138,7 @@ df -H --total /
 
 du -ak | sort -nr | head -100
 
-Free some space on iBlocker:
+**Free some space on iBlocker:**
 
 sudo apt-get clean
 

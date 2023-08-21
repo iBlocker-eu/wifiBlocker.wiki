@@ -12,7 +12,7 @@ https://www.youtube.com/watch?v=p1bpI7pabxU
 
 **Internet/Advertise BLOCKER** - User can block/unblock websites at OSI level 7 (DNS) or OSI level 3 (iptables). Useful to restrict access to some sites especially for child protection. List of advertise sites available, and user has the option to block all of them or to upload customized lists.
 
-**Encrypton/Decryption** - User can encrypt file or message and send it to partner in a encrypted form (128-bit symmetric block cipher).
+**Encryption/Decryption** - User can encrypt file or message and send it to partner in a encrypted form (128-bit symmetric block cipher).
 https://www.youtube.com/watch?v=osEerk72XCQ
 
 **Surveillance CAMERA*** - Optionally an USB Camera can be attached and the entire module inserted into a camera housing. The camera would be accessible from Internet, and the pictures or movies are available only to the user, based on his personal defined access. **No third parties or Cloud account involved**.

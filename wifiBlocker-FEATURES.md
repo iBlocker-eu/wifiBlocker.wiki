@@ -68,7 +68,6 @@ HELP available at http://wifiblocker.freemyip.com/piwall/HELP/vpn_help.html
 **0. Add a new IKEv2 connection (as sudo -s, and no spaces between the lines):**
 
 if ! grep -qs '^include /etc/ipsec\.d/\*\.conf$' /etc/ipsec.conf; then
-
   echo >> /etc/ipsec.conf
 
   echo 'include /etc/ipsec.d/*.conf' >> /etc/ipsec.conf

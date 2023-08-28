@@ -222,7 +222,7 @@ certutil -z <(head -c 1024 /dev/urandom) \
 
   --extKeyUsage serverAuth,clientAuth -8 "vpnclient"
 
-**7. Export .p12 file:**
+**7. Export .p12 file (generated in the folder from where you launch the command):**
 
 pk12util -d sql:/etc/ipsec.d -n "vpnclient" -o vpnclient.p12
 

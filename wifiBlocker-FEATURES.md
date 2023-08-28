@@ -65,7 +65,7 @@ HELP available at http://wifiblocker.freemyip.com/piwall/HELP/vpn_help.html
 
 **IKEv2 VPN SETUP**
 
-**0. Add a new IKEv2 connection:**
+**0. Add a new IKEv2 connection (as sudo -s, and no spaces between the lines):**
 
 if ! grep -qs '^include /etc/ipsec\.d/\*\.conf$' /etc/ipsec.conf; then
 

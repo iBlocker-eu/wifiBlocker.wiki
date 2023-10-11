@@ -65,7 +65,7 @@ HELP available at http://wifiblocker.freemyip.com/piwall/HELP/vpn_help.html
 
 **IKEv2 VPN SETUP**
 
-**0. Add a new IKEv2 connection (as sudo -s, and no spaces between the lines):**
+**1. Add a new IKEv2 connection (as sudo -s, and no spaces between the lines):**
 
 if ! grep -qs '^include /etc/ipsec\.d/\*\.conf$' /etc/ipsec.conf; then
 
@@ -84,8 +84,6 @@ and delete any certificate using below:
 
 certutil -D -d sql:/etc/ipsec.d  -n "IKEv2 VPN CA"
 
-
-**1. Open terminal as iblocker and launch _PUBLIC_IP=wifiblocker.freemyip.com_ (replace wifiblocker... with your DNS name).**
 
 **2. As root (sudo -s) user launch below (replace wifiblocker... with your DNS name, and no spaces between below lines):**
 

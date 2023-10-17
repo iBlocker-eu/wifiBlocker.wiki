@@ -269,6 +269,51 @@ WINDOWS CLIENT:
 https://github.com/hwdsl2/setup-ipsec-vpn/blob/master/docs/ikev2-howto.md#android
 
 
+**VPN CHECKS**
+
+**sudo ipsec verify**
+
+Verifying installed system and configuration files
+
+
+Version check and ipsec on-path                         [OK]
+
+Libreswan 4.12
+
+Checking for IPsec support in kernel                    [OK]
+
+ NETKEY: Testing XFRM related proc values
+
+         ICMP default/send_redirects                    [OK]
+
+         ICMP default/accept_redirects                  [OK]
+
+         XFRM larval drop                               [OK]
+
+Pluto ipsec.conf syntax                                 [OK]
+
+Checking rp_filter                                      [OK]
+
+Checking that pluto is running                          [OK]
+
+ Pluto listening for IKE on udp 500                     [OK]
+
+ Pluto listening for IKE/NAT-T on udp 4500              [OK]
+
+ Pluto ipsec.secret syntax                              [OK]
+
+Checking 'ip' command                                   [OK]
+
+Checking 'iptables' command                             [OK]
+
+Checking 'prelink' command does not interfere with FIPS [OK]
+
+Checking for obsolete ipsec.conf options                [OBSOLETE KEYWORD]
+
+Warning: ignored obsolete keyword 'interfaces'
+
+**sudo ipsec status**
+
 
 
 

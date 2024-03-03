@@ -172,7 +172,7 @@ sudo sed -i  '/#net.ipv4.ip_forward=1/c\net.ipv4.ip_forward=1' /etc/sysctl.conf
 
 
 ---------------------
-**FFMPEG COMMANDS **
+**FFMPEG COMMANDS**
 
 ffmpeg -i ZOOM0005.MOV -c:v libx264 -crf 23 -c:a aac -b:a 160k 5.mp4  **-convert mov to mp4**
 

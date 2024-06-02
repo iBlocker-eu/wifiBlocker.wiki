@@ -176,6 +176,8 @@ sudo sed -i  '/#net.ipv4.ip_forward=1/c\net.ipv4.ip_forward=1' /etc/sysctl.conf
 ---------------------
 **FFMPEG COMMANDS**
 
+ffmpeg -i input.mov -q:v 0 output.mp4    ** - convert mov to mp4 **
+
 ffmpeg -i ZOOM0005.MOV -c:v libx264 -crf 23 -c:a aac -b:a 160k 5.mp4  **-convert mov to mp4**
 
 ffmpeg -ss 00:17 -i 5.mp4 -c:v copy -c:a copy 5-trimmed.mp4  **-cut first 17 seconds from video, no encoding**

@@ -433,12 +433,19 @@ motion.conf settings below:
 
 
 daemon on
+
 setup_mode off
+
 ; pid_file value
+
 ; log_file value
+
 log_level 6
+
 ; target_dir value
+
 target_dir /opt/IB/MOTION
+
 videodevice /dev/video0
 ideo device.  See motion_guide.html
 ; vid_control_params value

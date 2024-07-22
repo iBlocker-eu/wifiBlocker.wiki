@@ -370,7 +370,7 @@ User can block access from countries IP(v4/v6) ranges (can select country or upl
 
 ![](https://www.2transfer.eu/github/pics/block_countries.JPG)
 
-List of countries IDs available at [https://github.com/iBlocker-eu/iBlocker/blob/master/bulk-block-countries.txt](https://github.com/iBlocker-eu/iBlocker/blob/master/bulk-block-countries.txt)
+List of countries IDs available at [https://github.com/iBlocker-eu/iBlocker/blob/master/bulk-block-countries.txt](https://github.com/iBlocker-eu/iBlocker/blob/master/bulk-block-countries.txt  - just delete the country you are located in, before uploading the list)
 
 An ipset list is created as below:
 

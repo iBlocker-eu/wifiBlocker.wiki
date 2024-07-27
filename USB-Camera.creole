@@ -1,7 +1,7 @@
 
 iBlocker is configured for an USB camera: a daemon will automatically detect it and use it via motion. Used port for video is 8081.
 
-motion.conf settings below:
+**motion.conf** settings below:
 
 daemon on
 
@@ -105,20 +105,20 @@ movie_passthrough on
 
 1. In order to access the camera (port 8081) from Internet, port 8081 from iBlocker could be forwarded to a public server (8x.ab4.17z.22x) as below:
 
-On server 8x.ab4.17z.22x,  change below lines from /etc/sshd_config:
+On server 8x.ab4.17z.22x,  change below lines from **/etc/sshd_config**:
 
-AllowTcpForwarding yes
+**AllowTcpForwarding yes**
 
-GatewayPorts yes
+**GatewayPorts yes**
 
-then systemctl ssh.service restart
+then **systemctl ssh.service restart**
 
 2. On iBlocker run below command:
 
-ssh -R 8081:localhost:8081 user@8x.ab4.17z.22x    and add user/pass when requested.
+**ssh -R 8081:localhost:8081 user@8x.ab4.17z.22x**    and add user/pass when requested.
 
 
-Then on server 8x.ab4.17z.22x, port 8081 is open and could be accessed as http://8x.ab4.17z.22x:8081
+Then on server 8x.ab4.17z.22x, port 8081 is open and could be accessed as **http://8x.ab4.17z.22x:8081**
 
 nmap localhost
 

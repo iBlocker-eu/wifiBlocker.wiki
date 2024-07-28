@@ -191,4 +191,10 @@ date | sha256sum | head -c12
 or
  head -c32 /dev/urandom | base64
 
+---------------------
+DNS
+
+named-checkzone d-ns.org /etc/bind/db.d-ns.org
+
+---------------------
 

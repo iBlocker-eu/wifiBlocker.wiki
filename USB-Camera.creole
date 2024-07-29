@@ -142,7 +142,7 @@ Generate public/private rsa key pair
 
 Note: Leave password blank
 
-You will need to copy id_rsa.pub file from iblocker /home/autossh/.ssh/ to the /home/iblocker/.ssh/authorized_keys file on the remote system 
+You will need to copy id_*.pub file from iblocker /home/autossh/.ssh/ to the /home/iblocker/.ssh/authorized_keys file on the remote system 
 you want to connect to for the tunnel - 8x.ab4.17z.22x. 
 
 

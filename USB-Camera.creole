@@ -157,9 +157,9 @@ ssh -f -N -R 8081:localhost:8081 iblocker@8x.ab4.17z.22x
 ------------------------------
 Add below command in /etc/rc.local or in crontab???? - tbc
 
-sudo -u autossh ssh -f -N -R 8081:localhost:8081 iblocker@8x.ab4.17z.22x
+su -c "ssh -f -N -R 8081:localhost:8081 iblocker@85.214.172.223" autossh
 
-1. In order to access the camera (port 8081) from Internet, port 8081 from iBlocker could be forwarded to a public server (8x.ab4.17z.22x) as below:
+In order to access the camera (port 8081) from Internet, port 8081 from iBlocker could be forwarded to a public server (8x.ab4.17z.22x) as below:
 
 On server 8x.ab4.17z.22x,  change below lines from **/etc/sshd_config**:
 
@@ -168,11 +168,6 @@ On server 8x.ab4.17z.22x,  change below lines from **/etc/sshd_config**:
 **GatewayPorts yes**
 
 then **systemctl ssh.service restart**
-
-2. On iBlocker run below command:
-
-**ssh -f -N -R 8081:localhost:8081 iblocker@8x.ab4.17z.22x**    and add user/pass when requested.
-
 
 Then on server 8x.ab4.17z.22x, port 8081 is open and could be accessed as   http://8x.ab4.17z.22x:8081
 

@@ -1,4 +1,28 @@
+**Install motion on iBlocker**
 
+# apk add build-base v4l-utils autoconf automake bash gettext-dev v4l-utils-dev linux-headers libjpeg-turbo-dev ffmpeg-dev libmicrohttpd-dev libwebp-dev
+
+Download and unzip motion-release-4.6.0.tar.gz in /home/iblocker/
+
+cd /home/iblocker/motion-release-4.6.0
+
+autoreconf -fiv
+
+./configure
+
+make
+
+make install
+
+ -> conf file located in /usr/local/etc/motion
+
+ cp motion-dist.conf motion.conf and adjust the settings with iblocker motion.conf
+ 
+
+ /usr/local/bin/motion start or stop
+
+
+-----------------------------------
 iBlocker is configured for an USB camera: a daemon will automatically detect it and use it via motion. Used port for video is 8081.
 
 **motion.conf** settings below:

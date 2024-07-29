@@ -129,11 +129,11 @@ movie_passthrough on
 
 On iBlocker device create user autossh:
 
-~$ useradd -m -s /bin/false autossh
+~$ adduser -D autossh
 
 Switch to new user:
 
-# su -s /bin/bash autossh
+# su  autossh
 ~$ cd ~
 
 Generate public/private rsa key pair
@@ -142,14 +142,6 @@ Generate public/private rsa key pair
 
 Note: Leave password blank
 
-Once done, exit back to your normal user shell 
-exit
-
-
-Login to the iblocker and copy the id_rsa.pub content:
-
-# su -s /bin/bash autossh
-
 You will need to copy id_rsa.pub file from iblocker /home/autossh/.ssh/ to the /home/iblocker/.ssh/authorized_keys file on the remote system 
 you want to connect to for the tunnel - 8x.ab4.17z.22x. 
 
@@ -157,7 +149,7 @@ you want to connect to for the tunnel - 8x.ab4.17z.22x.
 ssh -f -N -R 8081:localhost:8081 iblocker@8x.ab4.17z.22x
 
 ------------------------------
-Add below command in /etc/rc.local or in crontab;
+Add below command in /etc/rc.local or in crontab???? - tbc
 
 sudo -u autossh ssh -f -N -R 8081:localhost:8081 iblocker@8x.ab4.17z.22x
 

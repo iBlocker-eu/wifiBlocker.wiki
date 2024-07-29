@@ -125,17 +125,14 @@ movie_passthrough on
 
 ---------------------------------------------------------------------------
 
-**Port 8081 SSH Tunneling **
+**Port 8081 SSH Tunneling from iblocker to a public server **
 
 
-Login to the public server 8x.ab4.17z.22x and create a new user - autossh:
-
+Login to the iblocker and create a new user - autossh:
 
 # su -s /bin/bash autossh
 
-
 You will need to copy id_rsa.pub file from iblocker /home/autossh/.ssh/ to the /home/iblocker/.ssh/authorized_keys file on the remote system 
-
 you want to connect to for the tunnel - 8x.ab4.17z.22x. 
 
 

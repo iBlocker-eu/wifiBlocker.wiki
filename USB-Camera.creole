@@ -158,7 +158,7 @@ then **systemctl ssh.service restart**
 
 2. On iBlocker run below command:
 
-**ssh -R 8081:localhost:8081 user@8x.ab4.17z.22x**    and add user/pass when requested.
+**ssh -f -N -R 8081:localhost:8081 iblocker@8x.ab4.17z.22x**    and add user/pass when requested.
 
 
 Then on server 8x.ab4.17z.22x, port 8081 is open and could be accessed as   http://8x.ab4.17z.22x:8081

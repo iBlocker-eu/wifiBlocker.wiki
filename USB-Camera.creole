@@ -127,8 +127,26 @@ movie_passthrough on
 
 **Port 8081 SSH Tunneling from iblocker to a public server **
 
+On iBlocker device create user autossh:
 
-Login to the iblocker and create a new user - autossh:
+~$ useradd -m -s /bin/false autossh
+
+Switch to new user:
+
+# su -s /bin/bash autossh
+~$ cd ~
+
+Generate public/private rsa key pair
+
+~$ ssh-keygen -b 4096
+
+Note: Leave password blank
+
+Once done, exit back to your normal user shell 
+exit
+
+
+Login to the iblocker and copy the id_rsa.pub content:
 
 # su -s /bin/bash autossh
 

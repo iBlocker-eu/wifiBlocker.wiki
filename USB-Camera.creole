@@ -134,6 +134,7 @@ On iBlocker device create user autossh:
 Switch to new user:
 
 # su  autossh
+
 ~$ cd ~
 
 Generate public/private rsa key pair

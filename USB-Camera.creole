@@ -162,11 +162,11 @@ Script should contain one line (outside #!/bin/sh):
 
 1. Delete files older than 12 hours:
 
-find /opt/IB/MOTION/ -name "*" -type f -mmin +720 -delete
+**find /opt/IB/MOTION/ -name "*" -type f -mmin +720 -delete**
 
 2. Delete files older than 1 day:
 
-find  /opt/IB/MOTION/ -name "*" -type f -mtime +1 -delete 
+**find  /opt/IB/MOTION/ -name "*" -type f -mtime +1 -delete **
 
 --------//-------------
 

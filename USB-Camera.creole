@@ -153,9 +153,28 @@ This key is not known by any other names.
 Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
 ~$ exit
 
+**Create SSH tunnel:**
+
 ssh -f -N -R 8081:localhost:8081 iblocker@8x.ab4.17z.22x
 
+pgrep -f 8081  - returns Process_ID for the SSH tunnel
+
+The command - **kill -9 `pgrep -f 8081`** - will stop the SSH tunnel created on port 8081
+
+On server 8x.ab4.17z.22x,  change below lines from **/etc/sshd_config**:
+
+**AllowTcpForwarding yes**
+
+**GatewayPorts yes**
+
+then **systemctl ssh.service restart**
+
+Then on server 8x.ab4.17z.22x, port 8081 is open and could be accessed as   http://8x.ab4.17z.22x:8081
+
 ------------------------------
+
+**Delete Motion movies**
+
 Create a script (empty_motion.sh, chmod 755 empty_motion.sh) in /etc/periodic/hourly.
 
 Script should contain one line (outside #!/bin/sh):
@@ -176,14 +195,5 @@ Script should contain one line (outside #!/bin/sh):
 
 
 
-On server 8x.ab4.17z.22x,  change below lines from **/etc/sshd_config**:
-
-**AllowTcpForwarding yes**
-
-**GatewayPorts yes**
-
-then **systemctl ssh.service restart**
-
-Then on server 8x.ab4.17z.22x, port 8081 is open and could be accessed as   http://8x.ab4.17z.22x:8081
 
 ---------------------------------------------------------------------------

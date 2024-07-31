@@ -1,6 +1,8 @@
 **Install motion on iBlocker**
 
-# apk add build-base v4l-utils autoconf automake bash gettext-dev v4l-utils-dev linux-headers libjpeg-turbo-dev ffmpeg-dev libmicrohttpd-dev libwebp-dev
+Launch below commands:
+
+apk add build-base v4l-utils autoconf automake bash gettext-dev v4l-utils-dev linux-headers libjpeg-turbo-dev ffmpeg-dev libmicrohttpd-dev libwebp-dev
 
 mkdir /opt/IB/MOTION    - the Motion video records location
 

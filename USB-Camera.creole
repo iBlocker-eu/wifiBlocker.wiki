@@ -160,11 +160,11 @@ Create a script (empty_motion.sh, chmod 755 empty_motion.sh) in /etc/periodic/ho
 
 Script should contain one line (outside #!/bin/sh):
 
-#### Delete files older than 12 hours:
+1. Delete files older than 12 hours:
 
 find /opt/IB/MOTION/ -name "*" -type f -mmin +720 -delete
 
-#### Delete files older than 1 day:
+2. Delete files older than 1 day:
 
 find  /opt/IB/MOTION/ -name "*" -type f -mtime +1 -delete 
 

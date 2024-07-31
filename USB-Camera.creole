@@ -159,7 +159,9 @@ Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
 
 **Create SSH tunnel:**
 
-ssh -f -N -R 8081:localhost:8081 iblocker@8x.ab4.17z.22x
+ssh -f -N -R 8081:localhost:8081 iblocker@8x.ab4.17z.22x    - creates a SSH tunnel
+
+su -c "ssh -f -N -R 8081:localhost:8081 iblocker@8x.ab4.17z.22x" autossh  - creates SSH tunnel for user autossh
 
 pgrep -f 8081  - returns Process_ID for the SSH tunnel
 

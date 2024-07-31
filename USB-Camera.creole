@@ -157,16 +157,21 @@ ssh -f -N -R 8081:localhost:8081 iblocker@8x.ab4.17z.22x
 
 ------------------------------
 Create a script (empty_motion.sh, chmod 755 empty_motion.sh) in /etc/periodic/hourly.
+
 Script should contain one line (outside #!/bin/sh):
 
 #### Delete files older than 12 hours:
-/usr/bin/find /opt/IB/MOTION/ -name "*" -type f -mmin +720 -delete
 
-#### Delete files older than 1 day
-/usr/bin/find  /opt/IB/MOTION/ -name "*" -type f -mtime +1 -delete 
+find /opt/IB/MOTION/ -name "*" -type f -mmin +720 -delete
+
+#### Delete files older than 1 day:
+
+find  /opt/IB/MOTION/ -name "*" -type f -mtime +1 -delete 
+
 --------//-------------
 
  and restart cron:
+
  rc-service crond restart
 
 

@@ -144,7 +144,7 @@ movie_passthrough on
 
 On iBlocker device create user autossh:
 
-~$ adduser -D autossh
+~# adduser -D autossh
 
 Switch to new user:
 

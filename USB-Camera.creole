@@ -1,6 +1,6 @@
 **Install motion on iBlocker**
 
-Launch below commands:
+Launch below commands (as root):
 
 apk add build-base v4l-utils autoconf automake bash gettext-dev v4l-utils-dev linux-headers libjpeg-turbo-dev ffmpeg-dev libmicrohttpd-dev libwebp-dev
 

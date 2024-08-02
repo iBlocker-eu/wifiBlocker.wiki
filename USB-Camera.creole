@@ -1,5 +1,9 @@
 **Install motion on iBlocker**
 
+Uncomment below line from /etc/apk/repositories
+
+http://dl-cdn.alpinelinux.org/alpine/v3.20/community
+
 Launch below commands (as root):
 
 apk add build-base v4l-utils autoconf automake bash gettext-dev v4l-utils-dev linux-headers libjpeg-turbo-dev ffmpeg-dev libmicrohttpd-dev libwebp-dev

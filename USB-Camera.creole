@@ -31,6 +31,11 @@ make install
 
  /usr/local/bin/motion start or stop
 
+As root edit crontab (crontab -e) and add below line:
+
+@reboot	/var/www/localhost/cgi-bin/piwall/camera.cgi &
+
+Save and exit.
 
 -----------------------------------
 iBlocker is configured for an USB camera: a daemon will automatically detect it and use it via motion. Used port for video is 8081.

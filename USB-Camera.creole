@@ -161,9 +161,9 @@ Note: Leave password blank
 You will need to copy id_*.pub file from iblocker /home/autossh/.ssh/ to the /home/iblocker/.ssh/authorized_keys file on the remote system 
 you want to connect to for the tunnel - 8x.ab4.17z.22x. 
 
-Make a test connection: ~$ ssh iblocker@85.214.172.223   
-The authenticity of host '85.214.172.223 (85.214.172.223)' can't be established.
-ED25519 key fingerprint is SHA256:fjuh8TjIkcmPbkwm/yuUYXob9DniytS0Ofg+1pILUwA.
+Make a test connection: ~$ ssh iblocker@8x.ab4.17z.22x   
+The authenticity of host '8x.ab4.17z.22x  (8x.ab4.17z.22x)' can't be established.
+ED25519 key fingerprint is SHA256:fjuh8QWIkAXQWDYXob9DniytS0Ofg+1pKHUEWol.
 This key is not known by any other names.
 Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
 ~$ exit

@@ -142,17 +142,7 @@ movie_passthrough on
 
 **Port 8081 SSH Tunneling from iblocker to a public server **
 
-On iBlocker device create user autossh:
-
-~# adduser -D autossh
-
-Switch to new user:
-
-# su  autossh
-
-~$ cd ~
-
-Generate public/private rsa key pair
+As user=iblocker generate public/private rsa key pair
 
 ~$ ssh-keygen -b 4096
 
@@ -160,6 +150,10 @@ Note: Leave password blank
 
 You will need to copy id_*.pub file from iblocker /home/autossh/.ssh/ to the /home/iblocker/.ssh/authorized_keys file on the remote system 
 you want to connect to for the tunnel - 8x.ab4.17z.22x. 
+
+or 
+
+ssh-copy-id -i /home/iblocker/.ssh/id_ed25519 iblocker@8x.ab4.17z.22x 
 
 Make a test connection: ~$ ssh iblocker@8x.ab4.17z.22x   
 The authenticity of host '8x.ab4.17z.22x  (8x.ab4.17z.22x)' can't be established.

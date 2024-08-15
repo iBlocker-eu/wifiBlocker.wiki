@@ -164,11 +164,11 @@ Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
 
 **Create SSH tunnel:**
 
-ssh -f -N -R 8081:localhost:8081 iblocker@8x.ab4.17z.22x    - creates a SSH tunnel
+ssh -f -N -o ServerAliveInterval=60 -o ServerAliveCountMax=10 -o ExitOnForwardFailure=yes -R 8081:localhost:8081 iblocker@8x.ab4.17z.22x    - creates a SSH tunnel
 
 As iblocker edit crontab (crontab -e) and add below line:
 
-@reboot ssh -f -N -R 8081:localhost:8081 iblocker@8x.ab4.17z.22x &
+@reboot ssh -f -N -o ServerAliveInterval=60 -o ServerAliveCountMax=10 -o ExitOnForwardFailure=yes -R 8081:localhost:8081 iblocker@8x.ab4.17z.22x &
 
 Save and exit.
 
@@ -186,6 +186,17 @@ On server 8x.ab4.17z.22x,  change below lines from **/etc/sshd_config**:
 then **systemctl ssh.service restart**
 
 Then on server 8x.ab4.17z.22x, port 8081 is open and could be accessed as   http://8x.ab4.17z.22x:8081
+
+**Explanation** of ssh -f -N -o ServerAliveInterval=60 -o ServerAliveCountMax=10 -o ExitOnForwardFailure=yes -R 8081:localhost:8081 iblocker@85.214.172.223:
+
+- **-N** - Do not execute a remote command; this is useful for just forwarding ports.
+
+- **ServerAliveInterval** - the number of seconds that the client will wait before sending a "server alive" message to the server to keep the connection alive.
+
+- **ServerAliveCountMax** - the number of "server alive" messages which may be sent without reply from the server. If this threshold is reached ssh will disconnect from the server, terminating the session.
+
+- **ExitOnForwardFailure** - if set to "yes", the connection shall be terminated if ssh cannot set up all requested dynamic, tunnel, local, and remote port forwardings, (e.g. if either end is unable to bind and listen on a specified port).
+
 
 ------------------------------
 

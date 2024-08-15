@@ -197,6 +197,7 @@ Then on server 8x.ab4.17z.22x, port 8081 is open and could be accessed as   http
 
 - **ExitOnForwardFailure** - if set to "yes", the connection shall be terminated if ssh cannot set up all requested dynamic, tunnel, local, and remote port forwardings, (e.g. if either end is unable to bind and listen on a specified port).
 
+- **-R 8080:localhost:80** - Specifies that the given port on the remote (server) host is to be forwarded to the given host and port on the local side. In this case, it means forward port 80 of the remote server to port 8080 of the client.
 
 ------------------------------
 

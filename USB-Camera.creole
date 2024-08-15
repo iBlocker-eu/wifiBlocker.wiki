@@ -166,9 +166,9 @@ Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
 
 ssh -f -N -R 8081:localhost:8081 iblocker@8x.ab4.17z.22x    - creates a SSH tunnel
 
-As root edit crontab (crontab -e) and add below line:
+As iblocker edit crontab (crontab -e) and add below line:
 
-su -c "ssh -f -N -R 8081:localhost:8081 iblocker@8x.ab4.17z.22x" autossh 
+@reboot ssh -f -N -R 8081:localhost:8081 iblocker@8x.ab4.17z.22x &
 
 Save and exit.
 

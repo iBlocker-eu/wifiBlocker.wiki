@@ -205,13 +205,7 @@ Script should contain one line (outside #!/bin/sh):
 
 3. As root use  crontab -e and add below lines:
 
-CRONTAB for root
-
-# do daily/weekly/monthly maintenance
-
-# min   hour    day     month   weekday command
-
-*/15    *       *       *       *       run-parts /etc/periodic/15min
+star-slash-15    *       *       *       *       run-parts /etc/periodic/15min
 
 0       *       *       *       *       run-parts /etc/periodic/hourly
 

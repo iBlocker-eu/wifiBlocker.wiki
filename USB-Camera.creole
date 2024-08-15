@@ -203,6 +203,31 @@ Script should contain one line (outside #!/bin/sh):
 
 **find  /opt/IB/MOTION/ -name "*" -type f -mtime +1 -delete **
 
+3. As root use  crontab -e and add below lines:
+
+CRONTAB for root
+
+# do daily/weekly/monthly maintenance
+
+# min   hour    day     month   weekday command
+
+*/15    *       *       *       *       run-parts /etc/periodic/15min
+
+0       *       *       *       *       run-parts /etc/periodic/hourly
+
+0       2       *       *       *       run-parts /etc/periodic/daily
+
+0       3       *       *       6       run-parts /etc/periodic/weekly
+
+0       5       1       *       *       run-parts /etc/periodic/monthly
+
+@reboot /var/www/localhost/cgi-bin/piwall/camera.cgi &
+
+
+4. As iblocker use crontab -e and add below line:
+
+@reboot ssh -f -N -R 8081:localhost:8081 iblocker@85.214.172.223 &
+
 --------//-------------
 
  and restart cron:

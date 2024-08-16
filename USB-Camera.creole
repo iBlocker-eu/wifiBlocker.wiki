@@ -138,6 +138,14 @@ stream_maxrate 20
 
 movie_passthrough on
 
+
+To restrict access to camera with user/password, add below lines to /usr/local/etc/motion/motion.conf and reboot.
+
+stream_auth_method 1
+
+stream_authentication iblocker:Test#1234
+
+
 ---------------------------------------------------------------------------
 
 **Port 8081 SSH Tunneling from iblocker to a public server **

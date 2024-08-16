@@ -223,7 +223,7 @@ Script should contain one line (outside #!/bin/sh):
 
 3. As root use  crontab -e and add below lines:
 
-star-slash-15    *       *       *       *       run-parts /etc/periodic/15min
+starslash15    *       *       *       *       run-parts /etc/periodic/15min
 
 0       *       *       *       *       run-parts /etc/periodic/hourly
 

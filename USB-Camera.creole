@@ -150,6 +150,10 @@ stream_authentication iblocker:Test#1234
 
 **Port 8081 SSH Tunneling from iblocker to a public server **
 
+Add user iblocker to group root:
+
+~# adduser iblocker root
+
 As user=iblocker generate public/private rsa key pair
 
 ~$ ssh-keygen -b 4096

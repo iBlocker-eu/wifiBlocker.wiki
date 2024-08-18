@@ -33,7 +33,10 @@ make install
 
 As root edit crontab (crontab -e) and add below line:
 
-@reboot	/var/www/localhost/cgi-bin/piwall/camera.cgi &
+@reboot /var/www/localhost/cgi-bin/piwall/camera.cgi &
+
+@reboot ssh -f -N -o ServerAliveInterval=60 -o ServerAliveCountMax=10 -o ExitOnForwardFailure=yes -R 8081:localhost:8081 iblocker@85.214.172.223 -i /home/iblocker/.ssh/id_ed25519 &
+
 
 Save and exit.
 
@@ -235,7 +238,7 @@ Script should contain one line (outside #!/bin/sh):
 
 3. As root use  crontab -e and add below lines:
 
-starslash15    *       *       *       *       run-parts /etc/periodic/15min
+starslash15    *       *       *       *       run-parts /etc/periodic/15min/empty_motion.sh
 
 0       *       *       *       *       run-parts /etc/periodic/hourly
 

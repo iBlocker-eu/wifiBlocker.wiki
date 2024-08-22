@@ -148,7 +148,7 @@ To restrict access to camera with user/password, add below lines to /usr/local/e
 
 stream_auth_method 1
 
-stream_authentication iblocker:Test#1234
+stream_authentication user:password
 
 
 ---------------------------------------------------------------------------

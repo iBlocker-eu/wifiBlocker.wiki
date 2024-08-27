@@ -39,6 +39,9 @@ As root edit crontab (crontab -e) and add below line:
 
 @reboot /var/www/localhost/cgi-bin/modem/AT/Read_SMS_Daemon.cgi &
 
+@reboot /var/www/localhost/cgi-bin/modem/AT/Usb0-Reboot-Daemon.cgi &
+
+
 
 Save and exit.
 

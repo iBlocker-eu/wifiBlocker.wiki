@@ -31,7 +31,7 @@ make install
 
  /usr/local/bin/motion start or stop
 
-As root edit crontab (crontab -e) and add below line:
+As root edit crontab (crontab -e) and add below lines:
 
 starslash15    *       *       *       *       run-parts /etc/periodic/15min/empty_motion
 

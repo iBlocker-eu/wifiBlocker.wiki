@@ -65,15 +65,14 @@ HELP available at http://wifiblocker.freemyip.com/piwall/HELP/vpn_help.html
 
 **IKEv2 VPN SETUP**
 
-**1. Add a new IKEv2 connection (as ```sudo -s```, and no spaces between the lines):**
+**1. Add a new IKEv2 connection (as sudo, and without spaces between the lines):**
 
-```if ! grep -qs '^include /etc/ipsec\.d/\*\.conf$' /etc/ipsec.conf; then
-
+```
+if ! grep -qs '^include /etc/ipsec\.d/\*\.conf$' /etc/ipsec.conf; then
   echo >> /etc/ipsec.conf
-
   echo 'include /etc/ipsec.d/*.conf' >> /etc/ipsec.conf
-
-fi```
+fi
+```
 
 **Check database with below command (as root: ```sudo -s```):**
 
@@ -118,19 +117,17 @@ EOF
 ```
 **3. For Libreswan 3.23 and newer launch below as root (sudo -s), no spaces between below lines:**
 
-```cat >> /etc/ipsec.d/ikev2.conf <<EOF
-
+```
+cat >> /etc/ipsec.d/ikev2.conf <<EOF
   modecfgdns="8.8.8.8 8.8.4.4"
-
   encapsulation=yes
-
   mobike=no
-
 EOF
 ```
 **4. Generate Certificate Authority (CA) and VPN server certificates (no space between below lines):**
 
-```certutil -z <(head -c 1024 /dev/urandom) \
+```
+certutil -z <(head -c 1024 /dev/urandom) \
   -S -x -n "IKEv2 VPN CA" \
   -s "O=IKEv2 VPN,CN=IKEv2 VPN CA" \
   -k rsa -g 3072 -v 120 \

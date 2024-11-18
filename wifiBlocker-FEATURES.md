@@ -1,33 +1,33 @@
 # Enable Encryption Decryption
 
 **CRYPTO HOW TO (commands in bold):**
-1. Run in terminal: **sudo cpan -i Crypt::Twofish**
+1. Run in terminal: ```sudo cpan -i Crypt::Twofish```
 and follow the instructions.
 
 2. As pi user, launch below below commands in terminal (command to delete .txt files older than 5 minutes from CRYPTO folder, every 12 hours):
 
-**(crontab -l;echo '0 */12 * * * sudo find /var/www/html/CRYPTO/ -name "*.txt" -type f -mmin +5 -exec rm -f {} \; >/dev/null 2>&1')|crontab -**
+```(crontab -l;echo '0 */12 * * * sudo find /var/www/html/CRYPTO/ -name "*.txt" -type f -mmin +5 -exec rm -f {} \; >/dev/null 2>&1')|crontab -```
 
 
 Command below to empty INSERTED folder every 720 minutes (12 hours)  (files older than 5 min):
 
-**(crontab -l;echo '0 */12 * * * sudo find /usr/lib/cgi-bin/piwall/INSERTED/ -name "*" -type f -mmin +5 -exec rm -f {} \; >/dev/null 2>&1')|crontab -**
+```(crontab -l;echo '0 */12 * * * sudo find /usr/lib/cgi-bin/piwall/INSERTED/ -name "*" -type f -mmin +5 -exec rm -f {} \; >/dev/null 2>&1')|crontab -```
 
                              --------------------//-------------------
 
 
-Check: **crontab -l**
+Check: ```crontab -l```
 
 Output:
 */2 * * * * sudo find /var/www/html/CRYPTO/ -name "*.txt" -type f -mmin +5 -exec rm -f {} \; >/dev/null 2>&1
 0 */12 * * * sudo find /usr/lib/cgi-bin/piwall/INSERTED/ -name "*" -type f -mmin +5 -exec rm -f {} \; >/dev/null 2>&1
 
 
-**tail -f /var/log/syslog | grep -i cron** - debug command
+```tail -f /var/log/syslog | grep -i cron``` - debug command
 
 Example how to delete all files older than 5 minutes:
 
-**sudo find /tmp -name "*" -type f -mmin +5 -exec rm -f {} \; >/dev/null 2>&1**
+```sudo find /tmp -name "*" -type f -mmin +5 -exec rm -f {} \; >/dev/null 2>&1```
 
 
 ------------------------------//--------------------------
@@ -47,7 +47,7 @@ A .txt extension would be added to the file. The receiver should delete it.
 # Virtual Private Network
 **X2LTP VPN SETUP**
 
-From browser access **http://172.25.1.1**   and select menu **Config->Configure VPN**:
+From browser access ```http://172.25.1.1```  and select menu ```Config->Configure VPN```:
 
 ![](https://www.2transfer.eu/github/pics/vpn1.JPG)
 
@@ -65,85 +65,60 @@ HELP available at http://wifiblocker.freemyip.com/piwall/HELP/vpn_help.html
 
 **IKEv2 VPN SETUP**
 
-**1. Add a new IKEv2 connection (as sudo -s, and no spaces between the lines):**
+**1. Add a new IKEv2 connection (as ```sudo -s```, and no spaces between the lines):**
 
-if ! grep -qs '^include /etc/ipsec\.d/\*\.conf$' /etc/ipsec.conf; then
+```if ! grep -qs '^include /etc/ipsec\.d/\*\.conf$' /etc/ipsec.conf; then
 
   echo >> /etc/ipsec.conf
 
   echo 'include /etc/ipsec.d/*.conf' >> /etc/ipsec.conf
 
-fi
+fi```
 
-**Check database with below command (as root: sudo -s):**
+**Check database with below command (as root: ```sudo -s```):**
 
 
- certutil -L -d sql:/etc/ipsec.d
+```certutil -L -d sql:/etc/ipsec.d```
 
 and delete any certificate using below:
 
-certutil -D -d sql:/etc/ipsec.d  -n "IKEv2 VPN CA"
+```certutil -D -d sql:/etc/ipsec.d  -n "IKEv2 VPN CA"```
 
 
 **2. As root (sudo -s) user launch below (replace wifiblocker... with your DNS name, and no spaces between below lines):**
 
-cat > /etc/ipsec.d/ikev2.conf <<EOF
+```cat > /etc/ipsec.d/ikev2.conf <<EOF
 
 conn ikev2-cp
-
   left=%defaultroute
-
   leftcert=wifiblocker.freemyip.com
-
   leftid=@wifiblocker.freemyip.com
-
   leftsendcert=always
-
   leftsubnet=0.0.0.0/0
-
   leftrsasigkey=%cert
-
   right=%any
-
   rightid=%fromcert
-
   rightaddresspool=192.168.43.10-192.168.43.250
-
   rightca=%same
-
   rightrsasigkey=%cert
-
   narrowing=yes
-
   dpddelay=30
-
   retransmit-timeout=300s
-
   dpdaction=clear
-
   auto=add
-
   ikev2=insist
-
   rekey=no
-
   pfs=no
-
   ike=aes256-sha2,aes128-sha2,aes256-sha1,aes128-sha1
-
   #ikev2=insist
-
   phase2alg=aes_gcm-null,aes128-sha1,aes256-sha1,aes128-sha2,aes256-sha2
-
   ikelifetime=24h
-
   salifetime=24h
-
 EOF
-
+```
 **3. For Libreswan 3.23 and newer launch below as root (sudo -s), no spaces between below lines:**
 
-cat >> /etc/ipsec.d/ikev2.conf <<EOF
+```cat >> /etc/ipsec.d/ikev2.conf <<EOF
 
   modecfgdns="8.8.8.8 8.8.4.4"
 
@@ -152,142 +127,108 @@ cat >> /etc/ipsec.d/ikev2.conf <<EOF
   mobike=no
 
 EOF
-
+```
 **4. Generate Certificate Authority (CA) and VPN server certificates (no space between below lines):**
 
-certutil -z <(head -c 1024 /dev/urandom) \
-
+```certutil -z <(head -c 1024 /dev/urandom) \
   -S -x -n "IKEv2 VPN CA" \
-
   -s "O=IKEv2 VPN,CN=IKEv2 VPN CA" \
-
   -k rsa -g 3072 -v 120 \
-
   -d sql:/etc/ipsec.d -t "CT,," -2
-
+```
 
 
 **Response:**
 
 Generating key.  This may take a few moments...
-
+```
 Is this a CA certificate [y/N]? y
-
 Enter the path length constraint, **enter** to skip [<0 for unlimited path]: > 
-
 Is this a critical extension [y/N]? N
-
-
-
-
+```
 
 **5.  Generate VPN server certificate (replace wifiblocker... with your DNS name, and no spaces between below lines):**
-
+```
 certutil -z <(head -c 1024 /dev/urandom) \
-
   -S -c "IKEv2 VPN CA" -n "wifiblocker.freemyip.com" \
-
   -s "O=IKEv2 VPN,CN=wifiblocker.freemyip.com" \
-
   -k rsa -g 3072 -v 120 \
-
   -d sql:/etc/ipsec.d -t ",," \
-
   --keyUsage digitalSignature,keyEncipherment \
-
   --extKeyUsage serverAuth \
-
   --extSAN "dns:wifiblocker.freemyip.com"
-
-
+```
 **6. Generate client certificate(s), then export the .p12 file that contains the client certificate, private key, and CA certificate:**
 
 **Note**: You may repeat this step to generate certificates for additional VPN clients, but make sure to replace every vpnclient with vpnclient2, etc. To connect multiple IKEv2 clients from behind the same NAT (e.g. home router) at the same time, you will need to generate a unique certificate for each client. 
 
 **Generate client certificate for “vpnclient” (no spaces between below lines):** 
-
+```
 certutil -z <(head -c 1024 /dev/urandom) \
-
   -S -c "IKEv2 VPN CA" -n "vpnclient" \
-
   -s "O=IKEv2 VPN,CN=vpnclient" \
-
   -k rsa -g 3072 -v 120 \
-
   -d sql:/etc/ipsec.d -t ",," \
-
   --keyUsage digitalSignature,keyEncipherment \
-
   --extKeyUsage serverAuth,clientAuth -8 "vpnclient"
-
+```
 **7. Export .p12 file (generated in the folder from where you launch the command):**
-
+```
 pk12util -d sql:/etc/ipsec.d -n "vpnclient" -o vpnclient.p12
-
+```
 Response:
-
+```
 Enter password for PKCS12 file:
-
 Re-enter password: test#1234
-
 pk12util: PKCS12 EXPORT SUCCESSFUL
-
+```
 **Response: vpnclient.p12 is created in your folder.**
 
 
 **8.  (For iOS clients) Export the CA certificate as ca.cer:**
-
+```
 certutil -L -d sql:/etc/ipsec.d -n "IKEv2 VPN CA" -a -o ca.cer
-
+```
 **9. To check database launch below**
-
+```
 certutil -L -d sql:/etc/ipsec.d
-
+```
 **Response:**
 
-Certificate Nickname                                         Trust Attributes
+```Certificate Nickname                                         Trust Attributes
                                                              SSL,S/MIME,JAR/XPI
-
 IKEv2 VPN CA                                                 CTu,u,u
-
 wifiblocker.freemyip.com                                     u,u,u
-
 vpnclient                                                    u,u,u
-
+```
 **10. (Important) Restart the IPsec service:**
-
+```
 service ipsec restart
-
-**Note:** please make sure that every line from /etc/ipsec.d/ikev2.conf  below line "conn ikev2-cp", starts with 2 spaces.
+```
+**Note:** please make sure that every line from ```/etc/ipsec.d/ikev2.conf```  below line "conn ikev2-cp", starts with 2 spaces.
 
 **11. Configure IKEv2 VPN clients:**
-
+```
 https://github.com/hwdsl2/setup-ipsec-vpn/blob/master/docs/ikev2-howto.md#configure-ikev2-vpn-clients
-
+```
 WINDOWS CLIENT:
-
+```
 https://github.com/hwdsl2/setup-ipsec-vpn/blob/master/docs/ikev2-howto.md#android
-
+```
 
 **VPN CHECKS**
 
-**sudo ipsec verify**
+```sudo ipsec verify```
 
 Verifying installed system and configuration files
 
-
+```
 Version check and ipsec on-path                         [OK]
-
 Libreswan 4.12
-
 Checking for IPsec support in kernel                    [OK]
-
  NETKEY: Testing XFRM related proc values
-
          ICMP default/send_redirects                    [OK]
-
          ICMP default/accept_redirects                  [OK]
-
          XFRM larval drop                               [OK]
 
 Pluto ipsec.conf syntax                                 [OK]
@@ -311,8 +252,9 @@ Checking 'prelink' command does not interfere with FIPS [OK]
 Checking for obsolete ipsec.conf options                [OBSOLETE KEYWORD]
 
 Warning: ignored obsolete keyword 'interfaces'
+```
 
-**sudo ipsec status**
+```sudo ipsec status```
 
 
 
@@ -374,18 +316,13 @@ List of countries IDs available at [https://github.com/iBlocker-eu/iBlocker/blob
 
 An ipset list is created as below:
 
-**ipset list**
+```ipset list```
 
 45.87.1X0.0/22
-
 31.14.3Z.0/23
-
 45.80.1A6.0/22
-
 45.67.1B6.0/22
-
 37.251.C92.0/21
-
 45.80.D.0/22
 
 and external access **from** those IP ranges would be blocked.
